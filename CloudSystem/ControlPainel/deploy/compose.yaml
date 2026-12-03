@@ -1,0 +1,33 @@
+# ControlPlane - Compose de REFERENCIA (CP04). Apenas o servico CP.
+# Nao inclui PostgreSQL nem Caddy: ambos ja existem e nao sao alvos de atualizacao.
+#
+# Variaveis exigidas (sem padrao inseguro):
+#   CP_IMAGE     referencia IMUTAVEL por digest: ghcr.io/<org>/<repo>@sha256:<64 hex>. Nunca tag/latest.
+#   CP_ENV_FILE  arquivo de configuracao FORA do Git (DB_*, HTTP_*...). Padrao: /etc/controlplane/cp.env
+#
+# Topologia: Linux, Caddy no mesmo host. network_mode: host faz o backend escutar em 127.0.0.1 DO HOST
+# (HTTP_HOST so aceita loopback), sem publicar porta. O Caddy e o unico caminho de entrada.
+# Em Docker Desktop (Windows/macOS) host networking nao equivale: esta topologia nao foi validada la.
+
+name: controlplane
+
+services:
+  cp:
+    image: ${CP_IMAGE:?defina CP_IMAGE com a referencia por digest (repo@sha256:...)}
+    init: true
+    network_mode: host
+    env_file:
+      - ${CP_ENV_FILE:-/etc/controlplane/cp.env}
+    restart: unless-stopped
+    # Tempo para o SIGTERM encerrar servidor e pool antes do SIGKILL.
+    stop_grace_period: 20s
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 256
+    mem_limit: 512m
+    # Sem volumes, sem socket Docker, sem portas publicadas.

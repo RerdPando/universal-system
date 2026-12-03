@@ -1,0 +1,96 @@
+{
+ "regiao": {
+  "role": "region",
+  "label": "Itens da NF-e (tabela rolável; use as setas do teclado para rolar)",
+  "tabindex": "0"
+ },
+ "focoRegiao": {
+  "outline": "none 3px",
+  "ehARegiao": true
+ },
+ "arrowRight": {
+  "antes": 0,
+  "depois": 80,
+  "max": 177
+ },
+ "tabLinha1": [
+  {
+   "el": "O item 1 movimenta o estoque",
+   "visivel": true,
+   "esq": 665,
+   "scrollLeft": 0
+  },
+  {
+   "el": "Trocar o produto do cadastro do item 1",
+   "visivel": true,
+   "esq": 756,
+   "scrollLeft": 0
+  },
+  {
+   "el": "Fator de conversão do item 1 (unidades d",
+   "visivel": true,
+   "esq": 962,
+   "scrollLeft": 0
+  },
+  {
+   "el": "Abrir lotes, ajuste e custo do item 1",
+   "visivel": true,
+   "esq": 1209,
+   "scrollLeft": 177
+  },
+  {
+   "el": "Selecionar o item 2 para o lote",
+   "visivel": true,
+   "esq": 321,
+   "scrollLeft": 0
+  },
+  {
+   "el": "O item 2 movimenta o estoque",
+   "visivel": true,
+   "esq": 665,
+   "scrollLeft": 0
+  },
+  {
+   "el": "Trocar o produto do cadastro do item 2",
+   "visivel": true,
+   "esq": 756,
+   "scrollLeft": 0
+  },
+  {
+   "el": "Fator de conversão do item 2 (unidades d",
+   "visivel": true,
+   "esq": 962,
+   "scrollLeft": 0
+  },
+  {
+   "el": "Abrir lotes, ajuste e custo do item 2",
+   "visivel": true,
+   "esq": 1209,
+   "scrollLeft": 177
+  }
+ ],
+ "suja": {
+  "botoes": [
+   {
+    "t": "Salvar",
+    "dentro": true,
+    "x": 1225
+   },
+   {
+    "t": "Desfazer",
+    "dentro": true,
+    "x": 1207
+   },
+   {
+    "t": "Lotes e custo",
+    "dentro": true,
+    "x": 1207
+   }
+  ],
+  "fundoAcoes": "rgb(254, 243, 226)",
+  "fundoLinha": "rgb(254, 243, 226)",
+  "alturaLinha": 145,
+  "larguraAcoes": 134
+ },
+ "desfezComEsc": "1.000000"
+}

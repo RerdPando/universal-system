@@ -1,0 +1,18 @@
+PASSOU | ui-5-390 1 importar pela caixa (campo de arquivo): aceita | 1239 ms
+PASSOU | ui-5-390 2 abre a gaveta da nota (Precisam de acao) com Ciencia/Confirmar a operacao | NF-e 910001 série 1 Fornecedor de Teste Ltda XML disponível R$ 254,00 Chave de acesso 5226 1011 4447
+PASSOU | ui-5-390 3 ciencia e confirmacao da operacao (AN simulado) | 5816 ms
+PASSOU | ui-5-390 4 abre a conferencia em pagina inteira | /fiscal/entrada/conferir/13
+PASSOU | ui-5-390 5 grade de itens: 5 itens, todos sem vinculo (cProd novos) | pendentes=5
+PASSOU | ui-5-390 5b vinculos pela tela: Buscar sugestoes, escolher, fator, previa e aplicar | escolhidos=5; "Aplicar a 5 itens"; pendentes depois=0; 9637 ms
+PASSOU | ui-5-390 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina | {"paginaRolaH":0,"regiaoRolaH":0,"modoCartao":true,"linhasNaPagina":5,"acoesForaDaTela":0,"fatores":5,"fatoresCortados":0,"larguraFator":120,"amostraFator":["1.000000","1.000000","1.000000","1.000000","50.000000"],"controlesSobrepostos":0}
+PASSOU | ui-5-390 6b fator digitado e Esc desfaz | 1.000000 -> 1.000000
+PASSOU | ui-5-390 6c "Lotes e custo" abre o detalhe da linha (inline, aria-expanded) | detalhe visivel=true
+PASSOU | ui-5-390 7 revisao: todos os itens entram, custo da nota, 0 bloqueios | custo esperado 254,00; Itens que entram no estoque 5 de 5
+PASSOU | ui-5-390 8 confirmar pela tela: "O estoque ja recebeu" | 1651 ms
+PASSOU | ui-5-390 9 integracao RECEBIDO | 
+PASSOU | ui-5-390 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos | recebimentos=1 itens=5 divergentes=0 valor_total=254.00 nota=254.00
+PASSOU | ui-5-390 11 aparece na aba Concluidas com o estoque Recebido | Estoque recebido
+PASSOU | ui-5-390 12 reimportar o mesmo XML: tela avisa repetida, 1 documento | documentos=1 Repetida
+PASSOU | ui-5-390 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+5x390: 16 passou, 0 falhou; marcas {"importar":1239,"manifestacao":5816,"vinculosTela":9637,"confirmar":1651}
+[]

@@ -1,0 +1,20 @@
+  [config-fim] rolagem horizontal: nao | alvos<44px: button:Fechar(30x32)
+  [config-fim] rolagem horizontal: nao
+minimo definido; textos "Definido/6.000": 3
+== minimo conta 1920: legenda minimo: 1 | alertas abaixo do minimo: 2
+  [minimo-conta] rolagem horizontal: nao
+== minimo empresa 1920: legenda minimo: 0 | alertas abaixo do minimo: 2
+  [minimo-empresa] rolagem horizontal: nao
+== minimo conta 1366: legenda minimo: 1 | alertas abaixo do minimo: 2
+  [minimo-conta] rolagem horizontal: nao
+== minimo empresa 1366: legenda minimo: 0 | alertas abaixo do minimo: 2
+  [minimo-empresa] rolagem horizontal: nao
+== minimo conta 1024: legenda minimo: 1 | alertas abaixo do minimo: 2
+  [minimo-conta] rolagem horizontal: nao
+== minimo empresa 1024: legenda minimo: 0 | alertas abaixo do minimo: 2
+  [minimo-empresa] rolagem horizontal: nao
+== minimo conta 390: legenda minimo: 1 | alertas abaixo do minimo: 2
+  [minimo-conta] rolagem horizontal: nao | alvos<44px: nenhum
+== minimo empresa 390: legenda minimo: 0 | alertas abaixo do minimo: 2
+  [minimo-empresa] rolagem horizontal: nao | alvos<44px: nenhum
+hosts nao locais bloqueados: fonts.googleapis.com

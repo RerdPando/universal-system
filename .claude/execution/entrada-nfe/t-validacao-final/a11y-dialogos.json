@@ -1,0 +1,55 @@
+{
+ "log": [
+  {
+   "cenario": "d1 dialogo da flag: ao abrir o foco entra no dialogo",
+   "ok": true,
+   "nota": "foco=\"Cancelar\""
+  },
+  {
+   "cenario": "d2 axe com o dialogo da flag aberto: sem violacao estrutural fora do shell",
+   "ok": true,
+   "nota": "[\"color-contrast:18\"]"
+  },
+  {
+   "cenario": "d3 Tab: 12 de 12 ficam dentro do dialogo",
+   "ok": true,
+   "nota": "fora=0"
+  },
+  {
+   "cenario": "d4 Esc fecha o dialogo e o foco volta ao botao da flag",
+   "ok": true,
+   "nota": "foco testid=alternar-caixa-nova \"Voltar à tela anterior\""
+  },
+  {
+   "cenario": "d5 Esc nao altera a flag (continua ligada)",
+   "ok": true,
+   "nota": "{\"filial_id\":1,\"caixa_nova\":true,\"versao\":3,\"atualizado_em\":\"2026-11-16T14:14:30.651Z\",\"atualizado_por\":3}"
+  },
+  {
+   "cenario": "d6 desligar so pelo teclado (Enter): tela anterior e servidor com caixa_nova=false",
+   "ok": true,
+   "nota": "{\"filial_id\":1,\"caixa_nova\":false,\"versao\":4,\"atualizado_em\":\"2026-11-16T14:47:13.880Z\",\"atualizado_por\":3}"
+  },
+  {
+   "cenario": "d7 ligar so pelo teclado: caixa nova de volta (flag deixada LIGADA)",
+   "ok": true,
+   "nota": "{\"filial_id\":1,\"caixa_nova\":true,\"versao\":5,\"atualizado_em\":\"2026-11-16T14:47:17.057Z\",\"atualizado_por\":3}"
+  },
+  {
+   "cenario": "d8 dialogo de acao: foco entra no dialogo ao abrir",
+   "ok": true,
+   "nota": "foco=\"\""
+  },
+  {
+   "cenario": "d9 axe com o dialogo de acao aberto: sem violacao estrutural",
+   "ok": true,
+   "nota": "[\"color-contrast:64\"]"
+  },
+  {
+   "cenario": "d10 Esc fecha e o foco volta ao botao que abriu",
+   "ok": true,
+   "nota": "foco=\"Marcar como tratada: nota 910021\""
+  }
+ ],
+ "achados": []
+}

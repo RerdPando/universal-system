@@ -1,0 +1,10 @@
+FALHOU | b2 prévia "Aceitar os lotes do XML" no item 3 | Prévia: Aceitar os lotes do XML
+PASSOU | b2 b2-revisao em 1920px: sem rolagem horizontal da página | delta=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\b2-revisao-1920.png
+PASSOU | b2 b2-revisao em 1366px: sem rolagem horizontal da página | delta=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\b2-revisao-1366.png
+PASSOU | b2 b2-revisao em 1024px: sem rolagem horizontal da página | delta=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\b2-revisao-1024.png
+PASSOU | b2 b2-revisao em 390px: sem rolagem horizontal da página | delta=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\b2-revisao-390.png
+PASSOU | b2 revisão: 37 de 45 itens entram no estoque; 8 fora, custo total do servidor | Itens que entram no estoque
+37 de 45 | Custo total previsto
+R$ 370,00
+PASSOU | b2 confirmação da nota longa | vados na confirmação. O estoque recebe a entrada pelo outbox (fila), em segundo plano — e já recebeu. Acompanhar a entrega ao estoque FILIAL Restaurante de Teste FORNECEDOR Fornecedor de Teste Ltda · 
+[]

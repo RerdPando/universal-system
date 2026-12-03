@@ -1,0 +1,9 @@
+PASSOU | ui-d.3 30 itens; 28 sem vinculo (cProd novos), os 2 primeiros reaproveitam o vinculo | pendentes=28
+escolhidos (cliques) 28
+PASSOU | ui-d.4 vinculos pela tela via sugestoes (previa + aplicar) | Aplicar a 28 itens; pendentes depois=0; cliques=28
+PASSOU | ui-d.5 revisao: 30 de 30 itens, custo R$ 5.580,00, sem bloqueios | Itens que entram no estoque 30 de 30
+PASSOU | ui-d.6 entrada de 30 itens confirmada pela tela, estoque recebido | 4141 ms
+PASSOU | ui-d final em 390px sem rolagem horizontal | delta=0
+PASSOU | ui-d final em 1366px sem rolagem horizontal | delta=0
+TEMPOS_UI {"abrirECabecalho":3586,"buscarSugestoes":5154,"previa":1833,"aplicar":3671,"conferenciaItens":33896,"confirmar":4141}
+[]

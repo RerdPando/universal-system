@@ -1,0 +1,12 @@
+import * as L from './api.mjs';
+const { api, ids, A } = L;
+console.log('flag', JSON.stringify((await api('admin','GET',`/fiscal/entrada/caixa-nova?filial_id=${A}`)).corpo));
+const { doc, eid } = await L.prepararAteItens('api-5');
+const v = await L.vincularTodos(eid, 5);
+console.log('vinc', v.pv.status, v.ap.status, v.ap.texto.slice(0,200));
+const cf = await L.conf(eid);
+console.log('pode', cf.pode_confirmar, cf.pendencias.slice(0,3), cf.valor_custo_total, ids.notas['api-5'].valor);
+const c = await api('admin','POST',`/fiscal/entrada/conferencias/${eid}/confirmar`,{versao:cf.entrada.versao});
+console.log('confirmar', c.status, c.texto.slice(0,200), c.ms);
+const i = await L.esperarRecebido(eid);
+console.log(JSON.stringify(i).slice(0,600));

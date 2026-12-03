@@ -1,0 +1,45 @@
+{
+ "log": [
+  {
+   "cenario": "f0.9 a caixa nova abre (abas Precisam de ação / Concluídas) e oferece \"Voltar à tela anterior\"",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "f0.10 recarregar mantem a caixa nova (servidor manda)",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "f0.11 desligar pela tela: reversao a tela antiga",
+   "ok": true,
+   "nota": "{\"filial_id\":1,\"caixa_nova\":false,\"versao\":2,\"atualizado_em\":\"2026-11-16T14:14:10.885Z\",\"atualizado_por\":3}"
+  },
+  {
+   "cenario": "f0.12 leitor (sem fiscal.entrada.configurar) NAO ve o controle de ligar/desligar",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "f0.13 leitor: PUT da flag recusado (403)",
+   "ok": true,
+   "nota": "status=403"
+  },
+  {
+   "cenario": "f0.12 conferente (sem fiscal.entrada.configurar) NAO ve o controle de ligar/desligar",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "f0.13 conferente: PUT da flag recusado (403)",
+   "ok": true,
+   "nota": "status=403"
+  },
+  {
+   "cenario": "f0.14 flag deixada LIGADA (API) para a matriz",
+   "ok": true,
+   "nota": "status=200 "
+  }
+ ],
+ "achados": []
+}

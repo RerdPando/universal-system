@@ -1,0 +1,41 @@
+# CP04 - integracao continua do ControlPlane. NUNCA publica: nao tem permissao de escrita.
+# Push comum e PR passam so por aqui; nada chega ao canal estavel.
+#
+# Local: este arquivo assume que a raiz do repositorio e a pasta do CP. Se o repositorio for
+# maior (ex.: monorepo), mova .github/ para a raiz.
+name: CP CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_call: # reutilizado por release.yml: mesmos testes antes de publicar
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: npm run typecheck
+      - name: PostgreSQL efemero (roles sem superusuario)
+        run: bash deploy/ci/provision-postgres.sh
+      - name: Testes de integracao (PostgreSQL real)
+        run: npm test
+      - name: Testes de imagem e assinatura (Docker real)
+        # Rede do host: o PostgreSQL de CI publica em 127.0.0.1:5432. O teste HTTPS com Caddy
+        # (https-caddy.e2e) depende da topologia do Docker Desktop e roda na homologacao local.
+        env:
+          CP_E2E_NETWORK: host
+        run: npm run test:e2e:ci

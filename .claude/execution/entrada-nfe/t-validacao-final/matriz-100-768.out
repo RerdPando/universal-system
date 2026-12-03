@@ -1,0 +1,18 @@
+PASSOU | ui-100-768 1 importar pela caixa (campo de arquivo): aceita | 1269 ms
+FALHOU | ui-100-768 2 abre a gaveta da nota (Precisam de acao) com Ciencia/Confirmar a operacao | Nota recebida Carregando…
+PASSOU | ui-100-768 3 ciencia e confirmacao da operacao (AN simulado) | 7273 ms
+PASSOU | ui-100-768 4 abre a conferencia em pagina inteira | /fiscal/entrada/conferir/21
+FALHOU | ui-100-768 5 grade de itens: 100 itens, todos sem vinculo (cProd novos); o contador 'So com pendencia' mostra 25 (so a pagina de 25 linhas - achado F-2) | pendentes no contador=95 de 100 itens
+PASSOU | ui-100-768 5b vinculos aplicados em lote pela API (a tela de sugestoes foi exercitada nas notas de 5 itens e na de 30 a 1366) | status=200
+PASSOU | ui-100-768 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina | {"paginaRolaH":0,"regiaoRolaH":0,"modoCartao":true,"linhasNaPagina":25,"acoesForaDaTela":0,"fatores":25,"fatoresCortados":0,"larguraFator":120,"amostraFator":["1.000000","1.000000","1.000000","1.000000","50.000000","1.000000"],"controlesSobrepostos":0}
+PASSOU | ui-100-768 6b fator digitado e Esc desfaz | 1.000000 -> 1.000000
+PASSOU | ui-100-768 6c "Lotes e custo" abre o detalhe da linha (inline, aria-expanded) | detalhe visivel=true
+PASSOU | ui-100-768 7 revisao: todos os itens entram, custo da nota, 0 bloqueios | custo esperado 5.745,00; Itens que entram no estoque 100 de 100
+PASSOU | ui-100-768 8 confirmar pela tela: "O estoque ja recebeu" | 3272 ms
+PASSOU | ui-100-768 9 integracao RECEBIDO | 
+PASSOU | ui-100-768 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos | recebimentos=1 itens=100 divergentes=0 valor_total=5745.00 nota=5745.00
+PASSOU | ui-100-768 11 aparece na aba Concluidas com o estoque Recebido | Estoque recebido
+PASSOU | ui-100-768 12 reimportar o mesmo XML: tela avisa repetida, 1 documento | documentos=1 Repetida
+PASSOU | ui-100-768 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+100x768: 14 passou, 2 falhou; marcas {"importar":1269,"manifestacao":7273,"confirmar":3272}
+[]

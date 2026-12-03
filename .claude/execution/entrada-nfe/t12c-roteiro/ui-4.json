@@ -1,0 +1,36 @@
+{
+ "log": [
+  {
+   "cenario": "ui-a.7 reconhecimento do risco da autorizacao nao verificada, pela tela",
+   "ok": true,
+   "nota": "Reconhecido por Supervisor 14172-11"
+  },
+  {
+   "cenario": "ui-a.8 revisao: reconhecimento registrado, sem bloqueios",
+   "ok": true,
+   "nota": "Autorização (SEFAZ) Não verificada · risco reconhecido por Supervisor 14172-11"
+  },
+  {
+   "cenario": "ui-a.9 entrada confirmada pela tela e estoque recebido",
+   "ok": true,
+   "nota": "1481 ms; O estoque recebe a entrada pelo outbox (fila), em segundo plano — e já recebeu. Acompanhar a entrega ao estoque"
+  },
+  {
+   "cenario": "ui-a final em 390px sem rolagem horizontal",
+   "ok": true,
+   "nota": "delta=0"
+  },
+  {
+   "cenario": "ui-a final em 1366px sem rolagem horizontal",
+   "ok": true,
+   "nota": "delta=0"
+  }
+ ],
+ "achados": [
+  {
+   "tipo": "console",
+   "onde": "perfil-admin @ /#/",
+   "texto": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  }
+ ]
+}

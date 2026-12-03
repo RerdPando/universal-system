@@ -1,0 +1,15 @@
+PASSOU | ui-100-1920 1 importar pela caixa (campo de arquivo): aceita | 1253 ms
+PASSOU | ui-100-1920 2 abre a gaveta da nota (Precisam de acao) com Ciencia/Confirmar a operacao | NF-e 910012 série 1 Fornecedor de Teste Ltda XML disponível R$ 5.745,00 Chave de acesso 5226 1011 44
+PASSOU | ui-100-1920 3 ciencia e confirmacao da operacao (AN simulado) | 5876 ms
+PASSOU | ui-100-1920 4 abre a conferencia em pagina inteira | /fiscal/entrada/conferir/23
+FALHOU | ui-100-1920 5 grade de itens: 100 itens; sem vinculo = 95 (os 5 primeiros reaproveitam o vinculo da nota de 5 itens da mesma largura, pelo codigo do fornecedor) | pendentes no contador=70 de 100 itens
+PASSOU | ui-100-1920 5b vinculos aplicados em lote pela API (a tela de sugestoes foi exercitada nas notas de 5 itens e na de 30 a 1366) | status=200
+PASSOU | ui-100-1920 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina | {"paginaRolaH":0,"regiaoRolaH":0,"modoCartao":false,"linhasNaPagina":25,"acoesForaDaTela":0,"fatores":25,"fatoresCortados":0,"larguraFator":88,"amostraFator":["1.000000","1.000000","1.000000","1.000000","50.000000","1.000000"],"controlesSobrepostos":0}
+PASSOU | ui-100-1920 6b fator digitado e Esc desfaz | 1.000000 -> 1.000000
+PASSOU | ui-100-1920 6c "Lotes e custo" abre o detalhe da linha (inline, aria-expanded) | detalhe visivel=true
+PASSOU | ui-100-1920 7 revisao: todos os itens entram, custo da nota, 0 bloqueios | custo esperado 5.745,00; Itens que entram no estoque 100 de 100
+PASSOU | ui-100-1920 8 confirmar pela tela: "O estoque ja recebeu" | 2704 ms
+PASSOU | ui-100-1920 9 integracao RECEBIDO | 
+PASSOU | ui-100-1920 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos | recebimentos=1 itens=100 divergentes=0 valor_total=5745.00 nota=5745.00
+PASSOU | ui-100-1920 11 aparece na aba Concluidas com o estoque Recebido | Estoque recebido	
+PASSOU | ui-100-1920 12 reimportar o mesmo XML: tela avisa repetida, 1 documento | documentos=1 Repetida

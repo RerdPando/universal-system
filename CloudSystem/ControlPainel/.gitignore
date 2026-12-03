@@ -1,0 +1,29 @@
+# Dependências
+node_modules/
+
+# Artefatos de build
+dist/
+coverage/
+*.tsbuildinfo
+
+# Segredos e configuração local (nunca versionar)
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Logs e temporários
+*.log
+npm-debug.log*
+.tmp/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

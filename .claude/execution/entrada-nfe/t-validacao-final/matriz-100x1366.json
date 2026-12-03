@@ -1,0 +1,105 @@
+{
+ "log": [
+  {
+   "cenario": "ui-100-1366 1 importar pela caixa (campo de arquivo): aceita",
+   "ok": true,
+   "nota": "1264 ms"
+  },
+  {
+   "cenario": "ui-100-1366 2 abre a gaveta da nota (Precisam de acao) com Ciencia/Confirmar a operacao",
+   "ok": true,
+   "nota": "NF-e 910009 série 1 Fornecedor de Teste Ltda XML disponível R$ 5.745,00 Chave de acesso 5226 1011 44"
+  },
+  {
+   "cenario": "ui-100-1366 3 ciencia e confirmacao da operacao (AN simulado)",
+   "ok": true,
+   "nota": "5943 ms"
+  },
+  {
+   "cenario": "ui-100-1366 4 abre a conferencia em pagina inteira",
+   "ok": true,
+   "nota": "/fiscal/entrada/conferir/22"
+  },
+  {
+   "cenario": "ui-100-1366 5 grade de itens: 100 itens, todos sem vinculo (cProd novos); o contador 'So com pendencia' mostra 25 (so a pagina de 25 linhas - achado F-2)",
+   "ok": false,
+   "nota": "pendentes no contador=70 de 100 itens"
+  },
+  {
+   "cenario": "ui-100-1366 5b vinculos aplicados em lote pela API (a tela de sugestoes foi exercitada nas notas de 5 itens e na de 30 a 1366)",
+   "ok": true,
+   "nota": "status=200"
+  },
+  {
+   "cenario": "ui-100-1366 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regiaoRolaH\":182,\"modoCartao\":false,\"linhasNaPagina\":25,\"acoesForaDaTela\":0,\"fatores\":25,\"fatoresCortados\":0,\"larguraFator\":88,\"amostraFator\":[\"1.000000\",\"1.000000\",\"1.000000\",\"1.000000\",\"50.000000\",\"1.000000\"],\"controlesSobrepostos\":0}"
+  },
+  {
+   "cenario": "ui-100-1366 B1 axe na grade de 100 itens: sem violacao fora do shell global",
+   "ok": false,
+   "nota": "[\"color-contrast:32\"] | da entrada: [\"color-contrast:1 kbd\"]"
+  },
+  {
+   "cenario": "ui-100-1366 B2 regiao rolavel da grade: role=region, aria-label e tabindex=0",
+   "ok": true,
+   "nota": "{\"role\":\"region\",\"label\":\"Itens da NF-e (tabela rolável; use as setas do teclado para rolar)\",\"tabindex\":\"0\"}"
+  },
+  {
+   "cenario": "ui-100-1366 B3 Tab pela grade (12 paradas): todos os controles ficam visiveis, nenhum sob a coluna fixa",
+   "ok": true,
+   "nota": "todos visiveis"
+  },
+  {
+   "cenario": "ui-100-1366 B4 foco na regiao + setas rolam para os lados",
+   "ok": true,
+   "nota": "scrollLeft 0 -> 80"
+  },
+  {
+   "cenario": "ui-100-1366 6b fator digitado e Esc desfaz",
+   "ok": true,
+   "nota": "1.000000 -> 1.000000"
+  },
+  {
+   "cenario": "ui-100-1366 6c \"Lotes e custo\" abre o detalhe da linha (inline, aria-expanded)",
+   "ok": true,
+   "nota": "detalhe visivel=true"
+  },
+  {
+   "cenario": "ui-100-1366 7 revisao: todos os itens entram, custo da nota, 0 bloqueios",
+   "ok": true,
+   "nota": "custo esperado 5.745,00; Itens que entram no estoque 100 de 100"
+  },
+  {
+   "cenario": "ui-100-1366 8 confirmar pela tela: \"O estoque ja recebeu\"",
+   "ok": true,
+   "nota": "2695 ms"
+  },
+  {
+   "cenario": "ui-100-1366 9 integracao RECEBIDO",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "ui-100-1366 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos",
+   "ok": true,
+   "nota": "recebimentos=1 itens=100 divergentes=0 valor_total=5745.00 nota=5745.00"
+  },
+  {
+   "cenario": "ui-100-1366 11 aparece na aba Concluidas com o estoque Recebido",
+   "ok": true,
+   "nota": "Estoque recebido\t"
+  },
+  {
+   "cenario": "ui-100-1366 12 reimportar o mesmo XML: tela avisa repetida, 1 documento",
+   "ok": true,
+   "nota": "documentos=1 Repetida"
+  },
+  {
+   "cenario": "ui-100-1366 13 confirmar de novo: nao duplica o recebimento",
+   "ok": true,
+   "nota": "status=200 recebimentos=1"
+  }
+ ],
+ "achados": []
+}

@@ -1,0 +1,61 @@
+contadores {"Precisam de ação":38,"Em andamento":3,"Concluídas":4,"Encerradas sem entrada":3,"Todas":48}
+PASSOU | a1 cinco abas com contador | {"Precisam de ação":38,"Em andamento":3,"Concluídas":4,"Encerradas sem entrada":3,"Todas":48}
+PASSOU | a1 contadores batem com o semeado (em andamento 3 (a 4a, com 2 tentativas, vai a Precisam de ação), concluídas 4, encerradas 3) | {"Precisam de ação":38,"Em andamento":3,"Concluídas":4,"Encerradas sem entrada":3,"Todas":48}
+PASSOU | a1 soma das abas = Todas | 48 vs 48
+PASSOU | a2 aba "Precisam de ação": 20 linhas (contador 38) | linhas=20 pag=Página 1 de 2 · 38 notas
+PASSOU | a2 aba "Em andamento": 3 linhas (contador 3) | linhas=3 pag=-
+PASSOU | a2 aba "Concluídas": 4 linhas (contador 4) | linhas=4 pag=-
+PASSOU | a2 aba "Encerradas sem entrada": 3 linhas (contador 3) | linhas=3 pag=-
+PASSOU | a2 aba "Todas": 20 linhas (contador 48) | linhas=20 pag=Página 1 de 3 · 48 notas
+PASSOU | a2 colunas com eixos separados (documento, manifestação, lançamento, estoque) | FORNECEDOR / NOTA | VALOR | DOCUMENTO | MANIFESTAÇÃO | LANÇAMENTO INTERNO | ESTOQUE | AÇÕES
+PASSOU | a2 estoque diferencia "Estoque recebido" e pendências de entrega | Estoque recebido / Estoque recebido / Falha na entrega ao estoque / Estoque precisa reconciliar / Estoque precisa reconciliar
+PASSOU | a3 paginação: página 2 de Precisam de ação | url=/fiscal/entrada?pagina=2 linhas=18
+PASSOU | a3 página 2 sobrevive ao recarregar | linhas=18
+PASSOU | a4 busca por CNPJ do fornecedor (1 nota) | linhas=1
+PASSOU | a4 busca sem resultado mostra estado vazio com "Limpar filtros" | Nenhuma nota encontrada com estes filtros. Limpar filtros
+PASSOU | a4 limpar filtros volta à lista | linhas=20
+opcoes status [
+  'Todos os status',
+  'Descoberto',
+  'Aguardando manifestação',
+  'Manifestado',
+  'XML disponível',
+  'Em conferência',
+  'Entrada confirmada',
+  'Recusado',
+  'Cancelado pelo emitente'
+]
+PASSOU | a4 filtro Status = Em conferência (2 notas, URL) | linhas=2 url=/fiscal/entrada?aba=todas&status=EM_CONFERENCIA
+PASSOU | a4 filtro Origem = Importação manual | linhas=20
+PASSOU | a4 filtro por período recebida (hoje >0; futuro =0) | hoje=20 futuro=0
+nova.xml
+Aceita
+Ver nota
+repetida.xml
+Repetida
+O documento já tem o XML
+invalida.xml
+Recusada
+O arquivo precisa ser a NF-e com o protocolo de autorização (nfeProc), e é nao-e-nfe
+PASSOU | a5 importação em lote: feedback por arquivo (aceita / repetida / recusada) | nova.xml Aceita Ver nota repetida.xml Repetida O documento já tem o XML invalida.xml Recusada O arquivo precisa ser a NF-e com o protocolo de autorização (nfeProc), e é nao-e-nfe
+PASSOU | a6 largura 1920: sem rolagem horizontal da página | scrollW-clientW=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\a-caixa-1920.png
+PASSOU | a6 largura 1366: sem rolagem horizontal da página | scrollW-clientW=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\a-caixa-1366.png
+PASSOU | a6 largura 1024: sem rolagem horizontal da página | scrollW-clientW=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\a-caixa-1024.png
+PASSOU | a6 largura 390: sem rolagem horizontal da página | scrollW-clientW=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\a-caixa-390.png
+[
+  {
+    tipo: 'console',
+    onde: 'perfil-admin @ /#/',
+    texto: 'Failed to load resource: the server responded with a status of 404 (Not Found)'
+  },
+  {
+    tipo: 'http422',
+    onde: 'perfil-admin @ /#/fiscal/entrada',
+    texto: 'POST /api/fiscal/entrada/importacoes'
+  },
+  {
+    tipo: 'console',
+    onde: 'perfil-admin @ /#/fiscal/entrada',
+    texto: 'Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)'
+  }
+]

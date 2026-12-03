@@ -1,0 +1,63 @@
+PASSOU | b3 nenhum item é vinculado sozinho (3 bloqueios "vincule ao item do cadastro") | bloqueios=3
+PASSOU | b3 sugestões: ambíguo sem recomendação, outra só por texto "confira", desconhecido sem sugestão | 
+PASSOU | b3 NEGATIVO: confirmar pela API com bloqueios é recusado (422) e não grava | status=422 {"pendencias":["Item 1: vincule ao item do cadastro","Item 2: vincule ao item do cadastro","Item 3: vincule ao item do cadastro"],"pendencias_detalhe":[{"codigo
+PASSOU | b3 revisão: confirmação indisponível enquanto há bloqueios | Antes de confirmar: 
+PASSOU | b3 vínculo consciente via prévia: sobra só o item sem sugestão (1 bloqueio) | bloqueios=1
+FALHOU | b3 item 3 vinculado pela grade; sem bloqueios | bloqueios=1
+PASSOU | b4 aviso: item sem posição no estoque (o recebimento cria saldo zero, não é movimentação) | Item 1: o item ainda não tem posição neste estoque; o recebimento cria a posição com saldo zero (não é movimentação) e d
+PASSOU | b4 confirmação sem saldo prévio: entrada confirmada e estoque recebido | O estoque recebe a entrada pelo outbox (fila), em segundo plano — e já recebeu. Acompanhar a entrega ao estoque
+PASSOU | b4 API de integração da entrada: RECEBIDO, 1 recebimento, sem incidente | status=200 {"entrada_id":16,"filial_id":1,"documento_recebido_id":4,"documento":{"numero":"31004","serie":"1","emitente_documento":"11444777000242","emitente_nome":"Fornecedor de Teste Ltda","chave_acesso":"5226
+FALHOU | b4 NEGATIVO: confirmar de novo não duplica o estoque (recusa ou resultado idempotente) | status=200 {"conferencia":{"entrada":{"id":16,"empresa_id":1,"filial_id":1,"documento_recebido_id":4,"situacao":"CONFIRMADA","perfil_operacao_id":1,"estoque_id":1,"data_en
+PASSOU | b7 admin com duas filiais: ao trocar para a filial B só vê as 3 notas dela | A=Precisam de ação 37|Em andamento 3|Concluídas 5|Encerradas sem entrada 3|Todas 48 B=Precisam de ação 3|Em andamento 0|Concluídas 0|Encerradas sem entrada 0|Todas 3 linhasB=3
+PASSOU | b7 as notas da filial B não aparecem as da A (CNPJ do fornecedor distinto das notas de A) | 
+PASSOU | b7 usuário só da filial B: caixa mostra só 3 notas da B | Precisam de ação 3|Em andamento 0|Concluídas 0|Encerradas sem entrada 0|Todas 3
+PASSOU | b7 NEGATIVO: usuário da filial B não acessa documento, lista, regras, vínculos, integração, conferência nem confirma da filial A (403/404) | 404,404,404,404,404,404,404
+PASSOU | b7 regras de custo são por filial: a B não herda a regra publicada da A | status=200 n=0
+PASSOU | b7 vínculos de fornecedor por filial: a B não herda os da A | status=200 n=0
+[
+  {
+    tipo: 'http422',
+    onde: 'perfil-admin @ /#/fiscal/entrada/conferir/15',
+    texto: 'POST /api/fiscal/entrada/conferencias/15/confirmar'
+  },
+  {
+    tipo: 'console',
+    onde: 'perfil-admin @ /#/fiscal/entrada/conferir/15',
+    texto: 'Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)'
+  },
+  {
+    tipo: 'http404',
+    onde: 'lojaB @ /#/fiscal/entrada',
+    texto: 'GET /api/fiscal/entrada/documentos/1'
+  },
+  {
+    tipo: 'http404',
+    onde: 'lojaB @ /#/fiscal/entrada',
+    texto: 'GET /api/fiscal/entrada/documentos?filial_id=1'
+  },
+  {
+    tipo: 'http404',
+    onde: 'lojaB @ /#/fiscal/entrada',
+    texto: 'GET /api/fiscal/entrada/regras-custo?filial_id=1'
+  },
+  {
+    tipo: 'http404',
+    onde: 'lojaB @ /#/fiscal/entrada',
+    texto: 'GET /api/fiscal/entrada/vinculos?filial_id=1'
+  },
+  {
+    tipo: 'http404',
+    onde: 'lojaB @ /#/fiscal/entrada',
+    texto: 'GET /api/fiscal/entrada/integracao?filial_id=1'
+  },
+  {
+    tipo: 'http404',
+    onde: 'lojaB @ /#/fiscal/entrada',
+    texto: 'GET /api/fiscal/entrada/conferencias/16'
+  },
+  {
+    tipo: 'http404',
+    onde: 'lojaB @ /#/fiscal/entrada',
+    texto: 'POST /api/fiscal/entrada/conferencias/16/confirmar'
+  }
+]

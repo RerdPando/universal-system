@@ -1,0 +1,21 @@
+{
+ "log": [
+  {
+   "cenario": "ui-a.1 importacao pela caixa: aceita",
+   "ok": true,
+   "nota": "Aceita"
+  }
+ ],
+ "achados": [
+  {
+   "tipo": "console",
+   "onde": "perfil-admin @ /#/login",
+   "texto": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "tipo": "console",
+   "onde": "perfil-admin @ /#/login",
+   "texto": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  }
+ ]
+}

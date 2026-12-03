@@ -1,0 +1,302 @@
+{
+ "axe": {
+  "caixa-1366": {
+   "total": [
+    "color-contrast:60"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 10,
+     "amostra": [
+      ".cfg-fiscal__link:nth-child(3) => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      ".cfg-fiscal__link[href=\"#/fiscal/configuracoes/entrada\"] => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      ".botao--primary > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "caixa-390": {
+   "total": [
+    "button-name:1",
+    "color-contrast:55",
+    "scrollable-region-focusable:1"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 10,
+     "amostra": [
+      ".cfg-fiscal__link:nth-child(3) => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      ".cfg-fiscal__link[href=\"#/fiscal/configuracoes/entrada\"] => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      ".botao--primary > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    },
+    {
+     "id": "scrollable-region-focusable",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".cartao.cartao--pad-md:nth-child(5) > .fiscal__tabela-scroll => Element should have focusable content"
+     ]
+    }
+   ]
+  },
+  "dialogo-flag": {
+   "total": [
+    "color-contrast:61"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 11,
+     "amostra": [
+      ".cfg-fiscal__link:nth-child(3) => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      ".cfg-fiscal__link[href=\"#/fiscal/configuracoes/entrada\"] => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      ".fiscal__acoes > .botao--primary.botao > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "caixa-gaveta": {
+   "total": [
+    "color-contrast:66"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 13,
+     "amostra": [
+      ".cfg-fiscal__link:nth-child(3) => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      ".cfg-fiscal__link[href=\"#/fiscal/configuracoes/entrada\"] => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      ".fiscal__acoes > .botao--primary.botao > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "acomp-1366": {
+   "total": [
+    "color-contrast:34"
+   ],
+   "daEntrada": []
+  },
+  "acomp-390": {
+   "total": [
+    "button-name:1",
+    "color-contrast:29"
+   ],
+   "daEntrada": []
+  },
+  "acomp-gaveta": {
+   "total": [
+    "color-contrast:35"
+   ],
+   "daEntrada": []
+  },
+  "acomp-dialogo-reprocessar": {
+   "total": [
+    "color-contrast:35"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".botao--primary > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "conf-cabecalho-1366": {
+   "total": [
+    "color-contrast:14"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 4,
+     "amostra": [
+      ".cfg-fiscal__link[href$=\"#/fiscal/entrada\"] => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      "#_r_s_ > .select-pesquisavel__value.select-pesquisavel__value--placeholder => Element has insufficient color contrast of 3.13 (foreground color: #8b929e, background color: #ffffff, font size: 10.5pt (14px), font weight",
+      "#_r_t_ > .select-pesquisavel__value.select-pesquisavel__value--placeholder => Element has insufficient color contrast of 3.13 (foreground color: #8b929e, background color: #ffffff, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "conf-itens-1366": {
+   "total": [
+    "color-contrast:36"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".cfg-fiscal__link => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:"
+     ]
+    }
+   ]
+  },
+  "conf-escrituracao-1366": {
+   "total": [
+    "color-contrast:12"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 2,
+     "amostra": [
+      ".cfg-fiscal__link[href$=\"#/fiscal/entrada\"] => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:",
+      ".cfg-fiscal__link[href=\"#/fiscal/entrada/regras-custo\"] => Element has insufficient color contrast of 3.12 (foreground color: #ff5a00, background color: #ffffff, font size: 9.8pt (13px), font weight:"
+     ]
+    }
+   ]
+  },
+  "conf-revisao-1366": {
+   "total": [
+    "color-contrast:11"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".cfg-fiscal__link => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:"
+     ]
+    }
+   ]
+  },
+  "conf-itens-390": {
+   "total": [
+    "button-name:1",
+    "color-contrast:32"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".cfg-fiscal__link => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:"
+     ]
+    }
+   ]
+  },
+  "conf-itens-detalhe-linha": {
+   "total": [
+    "color-contrast:36"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".cfg-fiscal__link => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:"
+     ]
+    }
+   ]
+  },
+  "conf-sugestoes": {
+   "total": [
+    "color-contrast:59"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".cfg-fiscal__link => Element has insufficient color contrast of 2.86 (foreground color: #ff5a00, background color: #f4f5f8, font size: 9.8pt (13px), font weight:"
+     ]
+    }
+   ]
+  }
+ },
+ "foco": {
+  "caixaRegiao": {
+   "role": null,
+   "label": null,
+   "tabindex": null,
+   "rolavel1366": false
+  },
+  "caixaRegiao390": {
+   "rolavel": false,
+   "tabindex": null
+  },
+  "dialogoFlagAbre": {
+   "tag": "BUTTON",
+   "label": "Cancelar",
+   "dentroDoDialogo": true
+  },
+  "dialogoFlagFecha": {
+   "tag": "BUTTON",
+   "label": "Voltar à tela anterior",
+   "dentroDoDialogo": false,
+   "testid": "alternar-caixa-nova"
+  },
+  "gavetaCaixaAbre": {
+   "tag": "H2",
+   "label": "NF-e 31050 série 1",
+   "dentroDoDialogo": true,
+   "gavetas": 1
+  },
+  "gavetaCaixaTab25": {
+   "sempreDentro": false,
+   "foraDaGaveta": 18
+  },
+  "gavetaCaixaShiftTab": false,
+  "gavetaCaixaFecha": {
+   "tag": "A",
+   "label": "Entradas",
+   "dentroDoDialogo": false,
+   "abridorEsperado": "Abrir a NF-e 31050/1 de Fornecedor de Teste Ltda",
+   "gavetaFechou": true
+  },
+  "acompRegiao": {
+   "role": null,
+   "label": null,
+   "tabindex": null,
+   "rolavel1366": false
+  },
+  "acompRegiao390": {
+   "rolavel": true,
+   "tabindex": null
+  },
+  "gavetaAcompAbre": {
+   "tag": "H2",
+   "label": "Nota 31045/1",
+   "dentroDoDialogo": true,
+   "gavetas": 1
+  },
+  "dialogoSobreGaveta": "sem acao com dialogo nesta gaveta",
+  "gavetaAcompFecha": {
+   "tag": "BODY",
+   "label": "Dapurku\nRetaguarda\nVisão geral\nRelatórios\nVendas\nPreços e pr",
+   "dentroDoDialogo": false,
+   "abridorEsperado": "Ver detalhe da nota 31045",
+   "gavetaFechou": true
+  },
+  "reprocessarAbre": {
+   "tag": "TEXTAREA",
+   "label": "acomp-justificativa",
+   "dentroDoDialogo": true
+  },
+  "reprocessarFecha": {
+   "tag": "BUTTON",
+   "label": "Reprocessar entrega: nota 31043",
+   "dentroDoDialogo": false,
+   "abridorEsperado": "Reprocessar entrega: nota 31043"
+  }
+ },
+ "achados": []
+}

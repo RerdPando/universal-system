@@ -1,0 +1,2 @@
+Quando um cliente tentar cancelar uma venda dá a opção dele realizar uma nota de devolução a cliente caso passou do prazo de cancelamento.
+Nota de devolução a cliente atualizar informação de acerto de caixa sem alterar o valor original do acerto.

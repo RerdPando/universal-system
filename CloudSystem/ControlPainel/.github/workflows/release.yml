@@ -1,0 +1,119 @@
+# CP04 - publicacao de release do ControlPlane no GHCR, assinada com Cosign (keyless).
+#
+# Dispara SOMENTE por tag X.Y.Z. Exige:
+#   - tag protegida no repositorio (Settings > Rules: restringir criacao/atualizacao/remocao de v*);
+#   - environment "release" com revisores obrigatorios (aprovacao humana antes de publicar);
+#   - pacote GHCR do CP com escrita restrita a este repositorio/workflow.
+# A release sai como RASCUNHO no GitHub: o canal estavel so existe depois que o responsavel a publica.
+# Este workflow NAO implanta nada. Credencial de leitura da VPS e outra, independente.
+#
+# Local: assume que a raiz do repositorio e a pasta do CP (ver ci.yml).
+name: CP release
+
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+
+permissions: {}
+
+jobs:
+  verify:
+    uses: ./.github/workflows/ci.yml
+    permissions:
+      contents: read
+
+  publish:
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: release
+    permissions:
+      contents: write # somente para criar o RASCUNHO da release com o manifesto
+      packages: write # somente o pacote GHCR deste repositorio
+      id-token: write # identidade OIDC do workflow para a assinatura keyless
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: A tag deve coincidir com package.json e estar na linha principal
+        run: |
+          set -euo pipefail
+          version="${GITHUB_REF_NAME#v}"
+          pkg="$(node -p "require('./package.json').version")"
+          [ "$version" = "$pkg" ] || { echo "tag ($version) difere de package.json ($pkg)" >&2; exit 1; }
+          git fetch --no-tags origin main
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main \
+            || { echo "o commit da tag nao esta em main" >&2; exit 1; }
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/controlplane" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build e publicacao da imagem (uma plataforma, sem attestations extras)
+        id: build
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          push: true
+          # A tag e so identificacao humana. A identidade da release e o digest.
+          tags: ${{ env.IMAGE }}:${{ env.VERSION }}
+          platforms: linux/amd64
+          provenance: false
+          sbom: false
+          build-args: |
+            APP_VERSION=${{ env.VERSION }}
+            GIT_COMMIT=${{ github.sha }}
+            SOURCE_URL=${{ github.server_url }}/${{ github.repository }}
+
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+        with:
+          cosign-release: 'v2.5.3'
+
+      - name: Assinar a imagem por digest (identidade OIDC deste workflow)
+        run: cosign sign --yes "${IMAGE}@${{ steps.build.outputs.digest }}"
+
+      - name: Verificar a propria assinatura com a identidade esperada
+        run: |
+          cosign verify "${IMAGE}@${{ steps.build.outputs.digest }}" \
+            --certificate-identity "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/.github/workflows/release.yml@${GITHUB_REF}" \
+            --certificate-oidc-issuer 'https://token.actions.githubusercontent.com' >/dev/null
+
+      - name: Manifesto de release (versao, commit, digest, compatibilidade)
+        run: |
+          set -euo pipefail
+          prev_tag="$(git describe --tags --abbrev=0 --match 'v[0-9]*' "${GITHUB_SHA}^" 2>/dev/null || true)"
+          args=()
+          if [ -n "$prev_tag" ]; then
+            prev_schema="$(git ls-tree --name-only "$prev_tag" migrations/ | sed -n 's#^migrations/\([0-9]\{4\}\)_.*\.sql$#\1#p' | sort | tail -1)"
+            args+=(--previous-schema "${prev_schema:-0000}")
+          fi
+          node dist/tools/release-manifest-cli.js \
+            --version "$VERSION" --commit "$GITHUB_SHA" --repository "$IMAGE" \
+            --digest "${{ steps.build.outputs.digest }}" --platform linux/amd64 \
+            --out release.json "${args[@]}"
+          cosign sign-blob --yes --bundle release.json.bundle release.json >/dev/null
+
+      - name: Rascunho da release com o manifesto assinado (publicar = aprovar o canal estavel)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --draft --verify-tag \
+            --title "ControlPlane $VERSION" \
+            --notes "Imagem: ${IMAGE}@${{ steps.build.outputs.digest }}" \
+            release.json release.json.bundle

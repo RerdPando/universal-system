@@ -1,0 +1,31 @@
+XMLs 249 nfe 1 nfce 248
+ANTES_ICP amb2 {"resultado":"INVALIDA","motivos":["O XML é do ambiente 1, e a filial está no 2","O certificado da assinatura não é da cadeia ICP-Brasil importada","(O emissor de C=BR, O=ICP-Brasil, ST=TO, L=Dianopolis, OU=AC SOLUTI Multipla v5, OU=[cnpj da AC], OU=Presencial, OU=Certificado PJ A1, CN=[emitente]:[cnpj] não está na cadeia ICP-Brasil importada)"],"avisos":[]}
+ICP arquivos 186 validos 186 recusados 0 []
+IMPORTADO pacote 4 situacao undefined
+certificados X.509 na cadeia 186
+NFE modelo 55 tpAmb 1 emissao 2026-10-20T08:33:03-03:00 protocolo cStat 100
+assinatura_valida true null
+cert valido de Jan  2 18:33:00 2026 GMT ate Jan  2 18:33:00 2027 GMT | emissor CN: AC SOLUTI Multipla v5 | tamanho do emissor O: ICP-Brasil
+cadeia_icp {"valido":true,"motivo":null}
+AC emissora (subject == issuer do emitente) presente na cadeia importada: true
+DEPOIS_ICP conferirXml filial CNPJ !== dest, amb 2 {"resultado":"INVALIDA","motivos":["O XML é do ambiente 1, e a filial está no 2"],"avisos":[]}
+DEPOIS_ICP conferirXml filial CNPJ !== dest, amb 1 {"resultado":"FORA_DO_INTERESSADO","motivos":["A filial não é destinatária, transportadora nem autorizada no XML"],"avisos":[]}
+amostra 8 NFC-e out 239 nov 9
+--- filial em ambiente 2
+NF-e  172610… mod 55 RECUSADA | O XML é do ambiente 1, e a filial está no 2 | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+--- filial em ambiente 1
+NF-e  172610… mod 55 RECUSADA | A filial não é destinatária, transportadora nem autorizada no XML | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao
+NFC-e 172610… mod 65 RECUSADA | Só a NF-e modelo 55 é importada (o arquivo é modelo 65): a NFC-e não entra como entrada fiscal | doc nao

@@ -1,0 +1,26 @@
+{
+ "log": [
+  {
+   "cenario": "ui-a.5 itens ja vinculados (vinculos criados pelo caso a da API reaproveitados), sem pendencia",
+   "ok": true,
+   "nota": "vínculo pelo código do fornecedor | vínculo pelo código do fornecedor"
+  },
+  {
+   "cenario": "ui-a.6 custo do servidor R$ 540,00 (so vProd)",
+   "ok": true,
+   "nota": "Custo total da nota\nR$ 540,00"
+  },
+  {
+   "cenario": "ui-a revisao em 390px sem rolagem horizontal",
+   "ok": true,
+   "nota": "delta=0"
+  }
+ ],
+ "achados": [
+  {
+   "tipo": "console",
+   "onde": "perfil-admin @ /#/",
+   "texto": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  }
+ ]
+}

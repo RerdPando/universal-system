@@ -1,0 +1,55 @@
+{
+ "log": [
+  {
+   "cenario": "ui-5-1366 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regiaoRolaH\":173,\"modoCartao\":false,\"linhasNaPagina\":5,\"acoesForaDaTela\":0,\"fatores\":5,\"fatoresCortados\":0,\"larguraFator\":88,\"amostraFator\":[\"1.000000\",\"1.000000\",\"1.000000\",\"1.000000\",\"50.000000\"],\"controlesSobrepostos\":0}"
+  },
+  {
+   "cenario": "ui-5-1366 6b fator digitado e Esc desfaz",
+   "ok": true,
+   "nota": "1.000000 -> 1.000000"
+  },
+  {
+   "cenario": "ui-5-1366 6c \"Lotes e custo\" abre o detalhe da linha (inline, aria-expanded)",
+   "ok": true,
+   "nota": "detalhe visivel=true"
+  },
+  {
+   "cenario": "ui-5-1366 7 revisao: todos os itens entram, custo da nota, 0 bloqueios",
+   "ok": true,
+   "nota": "custo esperado 254,00; Itens que entram no estoque 5 de 5"
+  },
+  {
+   "cenario": "ui-5-1366 8 confirmar pela tela: \"O estoque ja recebeu\"",
+   "ok": true,
+   "nota": "2145 ms"
+  },
+  {
+   "cenario": "ui-5-1366 9 integracao RECEBIDO",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "ui-5-1366 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos",
+   "ok": true,
+   "nota": "recebimentos=1 itens=5 divergentes=0 valor_total=254.00 nota=254.00"
+  },
+  {
+   "cenario": "ui-5-1366 11 aparece na aba Concluidas com o estoque Recebido",
+   "ok": true,
+   "nota": "Estoque recebido\t"
+  },
+  {
+   "cenario": "ui-5-1366 12 reimportar o mesmo XML: tela avisa repetida, 1 documento",
+   "ok": true,
+   "nota": "documentos=1 Repetida"
+  },
+  {
+   "cenario": "ui-5-1366 13 confirmar de novo: nao duplica o recebimento",
+   "ok": true,
+   "nota": "status=200 recebimentos=1"
+  }
+ ],
+ "achados": []
+}

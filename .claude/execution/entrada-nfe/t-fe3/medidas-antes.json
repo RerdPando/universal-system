@@ -1,0 +1,877 @@
+[
+ {
+  "largura": 390,
+  "itens": 5,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 324,
+  "regiaoClientW": 324,
+  "regiaoRolaH": 0,
+  "modoCartao": true,
+  "linhasNaPagina": 5,
+  "acoesForaDaTela": 0,
+  "fatores": 5,
+  "fatoresCortados": 0,
+  "maiorCorteFator": 0,
+  "larguraFator": 298,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000"
+  ],
+  "alturaLinha1": 663,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 183
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 90
+   },
+   {
+    "t": "AÇÕES",
+    "w": 24
+   }
+  ],
+  "sticky": null,
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-5itens-390.png"
+ },
+ {
+  "largura": 390,
+  "itens": 30,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 324,
+  "regiaoClientW": 324,
+  "regiaoRolaH": 0,
+  "modoCartao": true,
+  "linhasNaPagina": 25,
+  "acoesForaDaTela": 0,
+  "fatores": 25,
+  "fatoresCortados": 0,
+  "maiorCorteFator": 0,
+  "larguraFator": 298,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.000000",
+   "0.500000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.250000",
+   "1.000000"
+  ],
+  "alturaLinha1": 663,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 183
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 90
+   },
+   {
+    "t": "AÇÕES",
+    "w": 24
+   }
+  ],
+  "sticky": null,
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-30itens-390.png"
+ },
+ {
+  "largura": 390,
+  "itens": 100,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 324,
+  "regiaoClientW": 324,
+  "regiaoRolaH": 0,
+  "modoCartao": true,
+  "linhasNaPagina": 25,
+  "acoesForaDaTela": 0,
+  "fatores": 25,
+  "fatoresCortados": 0,
+  "maiorCorteFator": 0,
+  "larguraFator": 298,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.000000",
+   "0.500000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.250000",
+   "1.000000"
+  ],
+  "alturaLinha1": 663,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 183
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 90
+   },
+   {
+    "t": "AÇÕES",
+    "w": 24
+   }
+  ],
+  "sticky": null,
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-100itens-390.png"
+ },
+ {
+  "largura": 768,
+  "itens": 5,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 702,
+  "regiaoClientW": 702,
+  "regiaoRolaH": 0,
+  "modoCartao": true,
+  "linhasNaPagina": 5,
+  "acoesForaDaTela": 0,
+  "fatores": 5,
+  "fatoresCortados": 0,
+  "maiorCorteFator": 0,
+  "larguraFator": 676,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000"
+  ],
+  "alturaLinha1": 663,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 183
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 90
+   },
+   {
+    "t": "AÇÕES",
+    "w": 24
+   }
+  ],
+  "sticky": null,
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-5itens-768.png"
+ },
+ {
+  "largura": 768,
+  "itens": 30,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 702,
+  "regiaoClientW": 702,
+  "regiaoRolaH": 0,
+  "modoCartao": true,
+  "linhasNaPagina": 25,
+  "acoesForaDaTela": 0,
+  "fatores": 25,
+  "fatoresCortados": 0,
+  "maiorCorteFator": 0,
+  "larguraFator": 676,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.000000",
+   "0.500000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.250000",
+   "1.000000"
+  ],
+  "alturaLinha1": 663,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 183
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 90
+   },
+   {
+    "t": "AÇÕES",
+    "w": 24
+   }
+  ],
+  "sticky": null,
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-30itens-768.png"
+ },
+ {
+  "largura": 768,
+  "itens": 100,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 702,
+  "regiaoClientW": 702,
+  "regiaoRolaH": 0,
+  "modoCartao": true,
+  "linhasNaPagina": 25,
+  "acoesForaDaTela": 0,
+  "fatores": 25,
+  "fatoresCortados": 0,
+  "maiorCorteFator": 0,
+  "larguraFator": 676,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.000000",
+   "0.500000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.250000",
+   "1.000000"
+  ],
+  "alturaLinha1": 663,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 183
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 90
+   },
+   {
+    "t": "AÇÕES",
+    "w": 24
+   }
+  ],
+  "sticky": null,
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-100itens-768.png"
+ },
+ {
+  "largura": 1366,
+  "itens": 5,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 1193,
+  "regiaoClientW": 1024,
+  "regiaoRolaH": 169,
+  "modoCartao": false,
+  "linhasNaPagina": 5,
+  "acoesForaDaTela": 5,
+  "fatores": 5,
+  "fatoresCortados": 5,
+  "maiorCorteFator": 43,
+  "larguraFator": 41,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000"
+  ],
+  "alturaLinha1": 253,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 214
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 94
+   },
+   {
+    "t": "AÇÕES",
+    "w": 172
+   }
+  ],
+  "sticky": {
+   "esquerdaSemRolar": 1342,
+   "esquerdaRoladoAoFim": 1173
+  },
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-5itens-1366.png"
+ },
+ {
+  "largura": 1366,
+  "itens": 30,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 1223,
+  "regiaoClientW": 1024,
+  "regiaoRolaH": 199,
+  "modoCartao": false,
+  "linhasNaPagina": 25,
+  "acoesForaDaTela": 25,
+  "fatores": 25,
+  "fatoresCortados": 24,
+  "maiorCorteFator": 43,
+  "larguraFator": 41,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.000000",
+   "0.500000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.250000",
+   "1.000000"
+  ],
+  "alturaLinha1": 253,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 214
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 124
+   },
+   {
+    "t": "AÇÕES",
+    "w": 172
+   }
+  ],
+  "sticky": {
+   "esquerdaSemRolar": 1373,
+   "esquerdaRoladoAoFim": 1174
+  },
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-30itens-1366.png"
+ },
+ {
+  "largura": 1366,
+  "itens": 100,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 1223,
+  "regiaoClientW": 1024,
+  "regiaoRolaH": 199,
+  "modoCartao": false,
+  "linhasNaPagina": 25,
+  "acoesForaDaTela": 25,
+  "fatores": 25,
+  "fatoresCortados": 24,
+  "maiorCorteFator": 43,
+  "larguraFator": 41,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.000000",
+   "0.500000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.250000",
+   "1.000000"
+  ],
+  "alturaLinha1": 253,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 214
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 124
+   },
+   {
+    "t": "AÇÕES",
+    "w": 172
+   }
+  ],
+  "sticky": {
+   "esquerdaSemRolar": 1373,
+   "esquerdaRoladoAoFim": 1174
+  },
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-100itens-1366.png"
+ },
+ {
+  "largura": 1920,
+  "itens": 5,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 1218,
+  "regiaoClientW": 1218,
+  "regiaoRolaH": 0,
+  "modoCartao": false,
+  "linhasNaPagina": 5,
+  "acoesForaDaTela": 0,
+  "fatores": 5,
+  "fatoresCortados": 5,
+  "maiorCorteFator": 37,
+  "larguraFator": 47,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000"
+  ],
+  "alturaLinha1": 191,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 126
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 218
+   },
+   {
+    "t": "FATOR",
+    "w": 71
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 94
+   },
+   {
+    "t": "AÇÕES",
+    "w": 172
+   }
+  ],
+  "sticky": null,
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-5itens-1920.png"
+ },
+ {
+  "largura": 1920,
+  "itens": 30,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 1223,
+  "regiaoClientW": 1218,
+  "regiaoRolaH": 5,
+  "modoCartao": false,
+  "linhasNaPagina": 25,
+  "acoesForaDaTela": 0,
+  "fatores": 25,
+  "fatoresCortados": 24,
+  "maiorCorteFator": 43,
+  "larguraFator": 41,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.000000",
+   "0.500000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.250000",
+   "1.000000"
+  ],
+  "alturaLinha1": 253,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 214
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 124
+   },
+   {
+    "t": "AÇÕES",
+    "w": 172
+   }
+  ],
+  "sticky": {
+   "esquerdaSemRolar": 1373,
+   "esquerdaRoladoAoFim": 1368
+  },
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-30itens-1920.png"
+ },
+ {
+  "largura": 1920,
+  "itens": 100,
+  "paginaRolaH": 0,
+  "regiaoScrollW": 1223,
+  "regiaoClientW": 1218,
+  "regiaoRolaH": 5,
+  "modoCartao": false,
+  "linhasNaPagina": 25,
+  "acoesForaDaTela": 0,
+  "fatores": 25,
+  "fatoresCortados": 24,
+  "maiorCorteFator": 43,
+  "larguraFator": 41,
+  "amostraFator": [
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.000000",
+   "0.500000",
+   "1.000000",
+   "1.000000",
+   "12.000000",
+   "1.250000",
+   "1.000000"
+  ],
+  "alturaLinha1": 253,
+  "colunas": [
+   {
+    "t": "(sel)",
+    "w": 44
+   },
+   {
+    "t": "ITEM NA NF-E",
+    "w": 112
+   },
+   {
+    "t": "QTD. NA NF-E",
+    "w": 114
+   },
+   {
+    "t": "MOVIMENTA",
+    "w": 103
+   },
+   {
+    "t": "PRODUTO DO CADASTRO",
+    "w": 214
+   },
+   {
+    "t": "FATOR",
+    "w": 65
+   },
+   {
+    "t": "QTD. EM ESTOQUE",
+    "w": 142
+   },
+   {
+    "t": "CUSTO UNITÁRIO",
+    "w": 133
+   },
+   {
+    "t": "SITUAÇÃO",
+    "w": 124
+   },
+   {
+    "t": "AÇÕES",
+    "w": 172
+   }
+  ],
+  "sticky": {
+   "esquerdaSemRolar": 1373,
+   "esquerdaRoladoAoFim": 1368
+  },
+  "captura": "C:\\rerd\\foodsystem\\foodsystem\\.claude\\execution\\entrada-nfe\\t-fe3\\shots/antes-grade-100itens-1920.png"
+ }
+]

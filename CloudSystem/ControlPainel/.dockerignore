@@ -1,0 +1,19 @@
+# Lista de permissao: so entra no contexto de build o que a imagem precisa.
+*
+
+!package.json
+!package-lock.json
+!.npmrc
+!tsconfig.json
+!src/
+!migrations/
+
+# Mesmo dentro dos diretorios permitidos, nunca enviar segredos nem artefatos.
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/*.crt
+**/node_modules
+**/dist
+**/.git

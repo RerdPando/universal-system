@@ -1,0 +1,76 @@
+{
+ "log": [
+  {
+   "cenario": "rp.1 acompanhamento lista as duas entregas (letra morta, \"Falha de entrega\")",
+   "ok": true,
+   "nota": "Falha na entrega\tNão integrado\t"
+  },
+  {
+   "cenario": "rp.2 contador \"Reprocessos manuais: 0 de 2 (2 restantes)\"",
+   "ok": true,
+   "nota": "Reprocessos manuais: 0 de 2 (2 restantes)"
+  },
+  {
+   "cenario": "rp.3 justificativa curta e recusada na tela (10 a 500 caracteres), nada enviado",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "rp.4 apos 1 reprocesso: contador 1 de 2, espera e botao desabilitado com o motivo",
+   "ok": true,
+   "nota": "Reprocessos manuais: 1 de 2 (1 restante) · Aguarde até 16/11/2026 11:45:48 para reprocessar de novo. | Reprocessar entrega: nota 910021. Aguarde até 16/11/2026 11:45:48 para reprocessar de novo"
+  },
+  {
+   "cenario": "rp.5 passada a espera, o botao habilita sozinho (sem recarregar)",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "rp.6 limite atingido: contador \"limite atingido\" e Reprocessar desabilitado",
+   "ok": true,
+   "nota": "Reprocessos manuais: 2 de 2 (limite atingido) · O limite de 2 reprocessos manuais foi atingido: marque como tratada ou escale a quem decide (fica auditado)"
+  },
+  {
+   "cenario": "rp.7 PARTE 1: a linha mostra reprocesso.motivo.mensagem do servidor quando esgotado",
+   "ok": true,
+   "nota": "· O limite de 2 reprocessos manuais foi atingido: marque como tratada ou escale a quem decide (fica auditado)"
+  },
+  {
+   "cenario": "rp.8 PARTE 1: a gaveta mostra \"Motivo do bloqueio\" com a mensagem",
+   "ok": true,
+   "nota": "O limite de 2 reprocessos manuais foi atingido: marque como tratada ou escale a quem decide (fica auditado)"
+  },
+  {
+   "cenario": "rp.9 escalar e tratar pela tela: auditados (autor e justificativa) e o contador nao zera",
+   "ok": true,
+   "nota": "acoes=INTEGRACAO_REPROCESSADA,INTEGRACAO_REPROCESSADA,INTEGRACAO_ESCALADA,INTEGRACAO_TRATADA manuais=2"
+  },
+  {
+   "cenario": "rp.10 historico na gaveta com datas legiveis (sem ISO cru) e acoes",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "rp.11 DUAS ABAS reprocessam ao mesmo tempo (Core ok): 1 recebimento, 5 movimentos, 1 reprocesso contado",
+   "ok": true,
+   "nota": "recebimentos=1 movimentos=5 manuais=1 status=RECEBIDO; aba1=\"limite atingido) · O limite de 2 reprocessos manuais foi atingido: marque como tratada ou escale a q\" aba2=\"limite atingido) · O limite de 2 reprocessos manuais foi atingido: marque como tratada ou escale a q\""
+  },
+  {
+   "cenario": "rp.12 recuperacao: falha -> letra morta -> reprocesso -> RECEBIDO, 1 auditoria",
+   "ok": true,
+   "nota": "auditorias=1"
+  }
+ ],
+ "achados": [
+  {
+   "tipo": "http409",
+   "onde": "perfil-admin @ /#/fiscal/entrada/acompanhamento",
+   "texto": "POST /api/fiscal/entrada/integracao/25/reprocessar"
+  },
+  {
+   "tipo": "console",
+   "onde": "perfil-admin @ /#/fiscal/entrada/acompanhamento",
+   "texto": "Failed to load resource: the server responded with a status of 409 (Conflict)"
+  }
+ ]
+}

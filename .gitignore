@@ -1,0 +1,88 @@
+# ---------------------------------------------------------------
+# UniversalSystem - .gitignore (monorepo)
+# ---------------------------------------------------------------
+
+# Dependencias
+node_modules/
+.pnp.*
+.yarn/cache/
+.yarn/install-state.gz
+
+# Artefatos de build / saida
+dist/
+build/
+out/
+release/
+publish/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.cache/
+.next/
+.turbo/
+
+# .NET / Java (caso apareçam no monorepo)
+bin/
+obj/
+*.class
+
+# Segredos e configuracao local (nunca versionar)
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Configuracao local do Claude Code (pessoal por maquina)
+.claude/settings.local.json
+.claude/*.local.*
+
+# Bancos locais, dumps e backups
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.mdb
+*.bak
+*.dump
+backups/
+
+# Logs e temporarios
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.tmp/
+tmp/
+temp/
+*.tmp
+*.swp
+
+# Pacotes/instaladores gerados
+*.exe
+*.msi
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Editor / SO
+.vscode/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+.claude/execution/**/evidencias/
+.claude/execution/**/shots/

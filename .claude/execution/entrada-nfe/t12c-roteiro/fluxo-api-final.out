@@ -1,0 +1,122 @@
+  checagens com falha: ["ESTOQUE_PADRAO/AVISO","PERFIL_PADRAO/AVISO","REGRA_CUSTO_VIGENTE/BLOQUEIO"]
+PASSOU | T10 prontidao ANTES: a filial A nao tem regra de custo publicada (bloqueio) | pronta=false custo=REGRA_CUSTO_VIGENTE nivel=BLOQUEIO detalhe={"perfil_codigo":null,"rascunhos_existentes":0,"rascunho_sugerido_disponivel":true}
+  rascunho-sugerido 201 ["regra","versao","origem","publicada"] {"regra":{"id":2,"empresa_id":1,"filial_id":1,"perfil_codigo":"COMPRA_REVENDA","nome":"Compra para revenda (modelo da filial B)","criado_por":3,"criado_em":"2026-11-16T03:52:08.849Z"},"versao":{"id":2,"regra_id":2,"numero":1,"situacao":"RASCUNHO","vigencia_inicio":"2026-01-01","vigencia_fim":null,"c
+PASSOU | T10 rascunho sugerido criado (201) a partir do modelo publicado da filial B, SEM publicar | status=201 situacao=RASCUNHO fundamento=Modelo sugerido copiado da filial 2 (regra 1, versão 1): NÃO publicado, exige revisão do r
+PASSOU | T10 com so o rascunho a prontidao continua bloqueada (nao se publica sozinho) | pronta=false
+PASSOU | T10 revisao e publicacao por quem tem a permissao do fiscal | status=200 
+PASSOU | NEG o leitor (sem publicar custo) nao cria rascunho de regra (403) | status=403
+  checagens com falha depois: ["ESTOQUE_PADRAO/AVISO","PERFIL_PADRAO/AVISO"]
+PASSOU | T10 prontidao DEPOIS: pronta | pronta=true bloqueios=0
+
+===== caso a (2 itens, valor 540.00) =====
+PASSOU | a.1 upload (201): autentica, a filial e a destinataria | status=201 ACEITA aut=VERIFICADA papel=DESTINATARIO sefaz=NAO_VERIFICADA status_doc=XML_DISPONIVEL 
+PASSOU | a.2 aparece na caixa, aba Precisam de acao | total da aba=1
+PASSOU | a.3a ciencia da operacao (210210) registrada pelo AN simulado | status=200 REGISTRADA cStat=135 
+PASSOU | a.3b confirmacao da operacao (210200) registrada | status=200 REGISTRADA 
+PASSOU | a.3c o AN simulado recebeu exatamente 2 pedidos de evento | delta=2
+PASSOU | a.3d upload fica NAO_VERIFICADA (so a distribuicao do AN marca AUTORIZADA) | situacao_sefaz=NAO_VERIFICADA manifestacao_vigente=CONFIRMACAO status=XML_DISPONIVEL
+PASSOU | a.4 abre a conferencia (201) | status=201 
+PASSOU | a.4c reconhecimento do risco da autorizacao nao verificada (permissao propria, justificativa), feito na conferencia | status=200 
+PASSOU | a.4b cabecalho salvo (perfil COMPRA_REVENDA, estoque EST1) | status=200 
+  pendencias iniciais: 2 ["Item 1: vincule ao item do cadastro","Item 2: vincule ao item do cadastro"]
+PASSOU | a.5a vinculo do item 1 (UN->UN, fator 1) e do item 2 (SC0050->KG, fator 50) | 200  | 200 
+PASSOU | a.5 sem pendencias; pode confirmar | pode=true pendencias=0  avisos=1
+PASSOU | a.5b custo total do servidor = soma dos produtos (regra: so vProd soma) | valor_custo_total=540.00 soma vProd=540.00 itens=2
+PASSOU | a.6 confirmacao (200) | status=200 ["conferencia","entregue","avisos","avisos_detalhe"]
+  integracao {"entrada_id":1,"filial_id":1,"documento_recebido_id":1,"documento":{"numero":"900101","serie":"21","emitente_documento":"58415489000142","emitente_nome":"SOBBIS CEREALISTA LTDA","chave_acesso":"172611...[chave]"},"confirmado_em":"2026-11-16T03:52:23.131Z","concluida":true,"status_estoque":"RECEBIDO","motivo_reconciliacao":null,"entrega":{"evento_id":"eadb90a2-c7ef-4ede-bdc9-b6494fb865a5","tentativas":1,"ultimo_erro_codigo":null,"ultimo_erro_resumo":null,"proxima_tentativa_em":null,"publicado_em":"2026-11-16T03:52:26.353Z","letra_morta_em":null,"fechamento_pendente":false},"tratamento":null,"core":{"recebimento_id":1,"recebido_em":"2026-11-16T03:52:23.331Z","posic
+PASSOU | a.7 acompanhamento da integracao: RECEBIDO | 
+PASSOU | a.8 aparece na aba Concluidas | total da aba=1
+PASSOU | a.9 o Core tem exatamente 1 recebimento desta entrada | n=1 valor_total=540.00
+PASSOU | a.9b item 1: 10 UN a R$ 18,00 -> 10 em estoque, custo unitario 18,00, total 180,00 | {"numero_item":1,"item_id":2,"quantidade":"10.000000","custo_unitario":"18.000000","custo_total":"180.00","lote":null,"data_validade":null}
+PASSOU | a.9c item 2: 5 sacos de 50 kg a R$ 72,00 -> 250 KG, custo unitario 1,44, total 360,00 | {"numero_item":2,"item_id":3,"quantidade":"250.000000","custo_unitario":"1.440000","custo_total":"360.00","lote":null,"data_validade":null}
+  saldos (item_estoque) [{"item_id":2,"quantidade":"10.000000"},{"item_id":3,"quantidade":"250.000000"}]
+
+===== caso b (2 itens, valor 540.00) =====
+PASSOU | b.1 upload (201): autentica, a filial e a destinataria | status=201 ACEITA aut=VERIFICADA papel=DESTINATARIO sefaz=NAO_VERIFICADA status_doc=XML_DISPONIVEL 
+PASSOU | b.2 aparece na caixa, aba Precisam de acao | total da aba=1
+PASSOU | b.3a ciencia da operacao (210210) registrada pelo AN simulado | status=200 REGISTRADA cStat=135 
+PASSOU | b.3b confirmacao da operacao (210200) registrada | status=200 REGISTRADA 
+PASSOU | b.3c o AN simulado recebeu exatamente 2 pedidos de evento | delta=2
+PASSOU | b.3d upload fica NAO_VERIFICADA (so a distribuicao do AN marca AUTORIZADA) | situacao_sefaz=NAO_VERIFICADA manifestacao_vigente=CONFIRMACAO status=XML_DISPONIVEL
+PASSOU | b.4 abre a conferencia (201) | status=201 
+PASSOU | b.4c reconhecimento do risco da autorizacao nao verificada (permissao propria, justificativa), feito na conferencia | status=200 
+PASSOU | b.4b cabecalho salvo (perfil COMPRA_REVENDA, estoque EST1) | status=200 
+  pendencias iniciais: 1 ["Item 1: vincule ao item do cadastro"]
+  item 1 antes: {"un":"CX","vinculo":null,"item":null} item 2 antes: {"un":"SC0050","vinculo":"CODIGO_FORNECEDOR","item":3,"fator":"50.000000"}
+  vinculos nao persistem entre notas pela PUT da conferencia (item2 vinculo antes: 3 )
+PASSOU | b.5b vinculo do item 1 (CX->UN, fator de conversao 12) | 200 
+PASSOU | b.5 sem pendencias; pode confirmar | pode=true pendencias=0  avisos=1
+PASSOU | b.5b custo total do servidor = soma dos produtos (regra: so vProd soma) | valor_custo_total=540.00 soma vProd=540.00 itens=2
+PASSOU | b.6 confirmacao (200) | status=200 ["conferencia","entregue","avisos","avisos_detalhe"]
+  integracao {"entrada_id":2,"filial_id":1,"documento_recebido_id":2,"documento":{"numero":"900102","serie":"21","emitente_documento":"58415489000142","emitente_nome":"SOBBIS CEREALISTA LTDA","chave_acesso":"172611...[chave]"},"confirmado_em":"2026-11-16T03:52:37.468Z","concluida":true,"status_estoque":"RECEBIDO","motivo_reconciliacao":null,"entrega":{"evento_id":"1cd64f03-72cc-4df5-96d5-1f440fb80e02","tentativas":1,"ultimo_erro_codigo":null,"ultimo_erro_resumo":null,"proxima_tentativa_em":null,"publicado_em":"2026-11-16T03:52:37.511Z","letra_morta_em":null,"fechamento_pendente":false},"tratamento":null,"core":{"recebimento_id":2,"recebido_em":"2026-11-16T03:52:37.489Z","posic
+PASSOU | b.7 acompanhamento da integracao: RECEBIDO | 
+PASSOU | b.8 aparece na aba Concluidas | total da aba=2
+PASSOU | b.9 o Core tem exatamente 1 recebimento desta entrada | n=1 valor_total=540.00
+PASSOU | b.9b item 1: 10 CX x 12 = 120 UN, custo unitario 18/12 = 1,50, total 180,00 | {"numero_item":1,"item_id":2,"quantidade":"120.000000","custo_unitario":"1.500000","custo_total":"180.00","lote":null,"data_validade":null}
+
+===== caso c (2 itens, valor 540.00) =====
+PASSOU | c.1 upload (201): autentica, a filial e a destinataria | status=201 ACEITA aut=VERIFICADA papel=DESTINATARIO sefaz=NAO_VERIFICADA status_doc=XML_DISPONIVEL 
+PASSOU | c.2 aparece na caixa, aba Precisam de acao | total da aba=1
+PASSOU | c.3a ciencia da operacao (210210) registrada pelo AN simulado | status=200 REGISTRADA cStat=135 
+PASSOU | c.3b confirmacao da operacao (210200) registrada | status=200 REGISTRADA 
+PASSOU | c.3c o AN simulado recebeu exatamente 2 pedidos de evento | delta=2
+PASSOU | c.3d upload fica NAO_VERIFICADA (so a distribuicao do AN marca AUTORIZADA) | situacao_sefaz=NAO_VERIFICADA manifestacao_vigente=CONFIRMACAO status=XML_DISPONIVEL
+PASSOU | c.4 abre a conferencia (201) | status=201 
+PASSOU | c.4c reconhecimento do risco da autorizacao nao verificada (permissao propria, justificativa), feito na conferencia | status=200 
+PASSOU | c.4b cabecalho salvo (perfil COMPRA_REVENDA, estoque EST1) | status=200 
+  pendencias iniciais: 0 []
+PASSOU | c.5a item 1 trocado para o produto que controla lote | 200 
+  lotes do item 1 antes: [{"id":2,"numero":"LT2611A","fabricacao":"2026-10-05","validade":"2027-06-30","quantidade":"10.000000","origem":"XML"}] pendencias: []
+  previa lotes 200 {"modo":"PREVISUALIZAR","politica":"TUDO_OU_NADA","versao":4,"token_previa":"p1.4.f9aae2e6f0826ba33b4def0c252b6d135e10ffa4","pode_aplicar":true,"motivo_nao_aplicar":null,"total_selecionados":1,"total_ok":1,"total_com_erro":0,"itens":[{"numero_item":1,"status":"OK","campos_afetados":[],"antes":{"movimenta":true,"motivo_nao_movimenta":null,"item_id":4,"item_descricao":"06-SAL BOI MIX MOIDO 25KG (COM
+PASSOU | c.5b lote do XML (rastro) aceito pela previa + aplicacao | 200 
+PASSOU | c.5c item 1 com o lote do XML (LT2611A, 10 un) | [{"id":3,"numero":"LT2611A","fabricacao":"2026-10-05","validade":"2027-06-30","quantidade":"10.000000","origem":"XML"}]
+PASSOU | c.5 sem pendencias; pode confirmar | pode=true pendencias=0  avisos=1
+PASSOU | c.5b custo total do servidor = soma dos produtos (regra: so vProd soma) | valor_custo_total=540.00 soma vProd=540.00 itens=2
+PASSOU | c.6 confirmacao (200) | status=200 ["conferencia","entregue","avisos","avisos_detalhe"]
+  integracao {"entrada_id":3,"filial_id":1,"documento_recebido_id":3,"documento":{"numero":"900103","serie":"21","emitente_documento":"58415489000142","emitente_nome":"SOBBIS CEREALISTA LTDA","chave_acesso":"172611...[chave]"},"confirmado_em":"2026-11-16T03:52:42.529Z","concluida":true,"status_estoque":"RECEBIDO","motivo_reconciliacao":null,"entrega":{"evento_id":"a6ac778f-8d8a-4bdf-95cc-85e7d29c61ed","tentativas":1,"ultimo_erro_codigo":null,"ultimo_erro_resumo":null,"proxima_tentativa_em":null,"publicado_em":"2026-11-16T03:52:46.774Z","letra_morta_em":null,"fechamento_pendente":false},"tratamento":null,"core":{"recebimento_id":3,"recebido_em":"2026-11-16T03:52:42.604Z","posic
+PASSOU | c.7 acompanhamento da integracao: RECEBIDO | 
+PASSOU | c.8 aparece na aba Concluidas | total da aba=3
+PASSOU | c.9 o Core tem exatamente 1 recebimento desta entrada | n=1 valor_total=540.00
+PASSOU | c.9b o Core gravou o lote LT2611A com a validade do XML | {"numero_item":1,"item_id":4,"quantidade":"10.000000","custo_unitario":"18.000000","custo_total":"180.00","lote":"LT2611A","data_validade":"2027-06-30T03:00:00.000Z"}
+
+===== caso d (30 itens, valor 5580.00) =====
+PASSOU | d.1 upload (201): autentica, a filial e a destinataria | status=201 ACEITA aut=VERIFICADA papel=DESTINATARIO sefaz=NAO_VERIFICADA status_doc=XML_DISPONIVEL 
+PASSOU | d.2 aparece na caixa, aba Precisam de acao | total da aba=1
+PASSOU | d.3a ciencia da operacao (210210) registrada pelo AN simulado | status=200 REGISTRADA cStat=135 
+PASSOU | d.3b confirmacao da operacao (210200) registrada | status=200 REGISTRADA 
+PASSOU | d.3c o AN simulado recebeu exatamente 2 pedidos de evento | delta=2
+PASSOU | d.3d upload fica NAO_VERIFICADA (so a distribuicao do AN marca AUTORIZADA) | situacao_sefaz=NAO_VERIFICADA manifestacao_vigente=CONFIRMACAO status=XML_DISPONIVEL
+PASSOU | d.4 abre a conferencia (201) | status=201 
+PASSOU | d.4c reconhecimento do risco da autorizacao nao verificada (permissao propria, justificativa), feito na conferencia | status=200 
+PASSOU | d.4b cabecalho salvo (perfil COMPRA_REVENDA, estoque EST1) | status=200 
+  pendencias iniciais: 28 ["Item 3: vincule ao item do cadastro","Item 4: vincule ao item do cadastro","Item 5: vincule ao item do cadastro"]
+FALHOU | d.5a sugestoes (texto) para os 30 itens: uma por item, na unidade certa do estoque | escolhidos=28 sem= situacoes=SUGESTAO_TEXTUAL
+FALHOU | d.5b previa do lote de 30 vinculos: pode aplicar, nada gravado | status=200 ok=28 erro=0 
+PASSOU | d.5c lote aplicado (30 vinculos) | status=200 
+PASSOU | d.5 sem pendencias; pode confirmar | pode=true pendencias=0  avisos=1
+PASSOU | d.5b custo total do servidor = soma dos produtos (regra: so vProd soma) | valor_custo_total=5580.00 soma vProd=5580.00 itens=30
+PASSOU | d.6 confirmacao (200) | status=200 ["conferencia","entregue","avisos","avisos_detalhe"]
+  integracao {"entrada_id":4,"filial_id":1,"documento_recebido_id":4,"documento":{"numero":"900104","serie":"21","emitente_documento":"58415489000142","emitente_nome":"SOBBIS CEREALISTA LTDA","chave_acesso":"172611...[chave]"},"confirmado_em":"2026-11-16T03:52:56.103Z","concluida":true,"status_estoque":"RECEBIDO","motivo_reconciliacao":null,"entrega":{"evento_id":"6a1e2444-8b7e-4232-ae26-06935efe029c","tentativas":1,"ultimo_erro_codigo":null,"ultimo_erro_resumo":null,"proxima_tentativa_em":null,"publicado_em":"2026-11-16T03:52:56.433Z","letra_morta_em":null,"fechamento_pendente":false},"tratamento":null,"core":{"recebimento_id":4,"recebido_em":"2026-11-16T03:52:56.132Z","posic
+PASSOU | d.7 acompanhamento da integracao: RECEBIDO | 
+PASSOU | d.8 aparece na aba Concluidas | total da aba=4
+PASSOU | d.9 o Core tem exatamente 1 recebimento desta entrada | n=1 valor_total=5580.00
+PASSOU | d.9b o Core recebeu 30 itens e o custo total soma 5580,00 | itens=30 soma=5580.00
+  amostra item 3 e 4 {"numero_item":3,"item_id":5,"quantidade":"4.000000","custo_unitario":"18.000000","custo_total":"72.00","lote":null,"data_validade":null} {"numero_item":4,"item_id":6,"quantidade":"250.000000","custo_unitario":"1.440000","custo_total":"360.00","lote":null,"data_validade":null}
+
+===== negativos / idempotencia =====
+PASSOU | NEG reimportar a mesma nota: 200 REPETIDA, sem novo documento | status=200 REPETIDA
+PASSOU | NEG so existe 1 documento para a chave | n=1
+PASSOU | NEG confirmar de novo uma entrada ja confirmada nao duplica o recebimento no Core | status=200  recebimentos antes=1 depois=1
+  confirmar com versao velha: 200 {"conferencia":{"entrada":{"id":1,"empresa_id":1,"filial_id":1,"documento_recebido_id":1,"situacao":"CONFIRMADA","perfil_operacao_id":1,"estoque_id":1,"data_ent
+PASSOU | NEG a entrada confirmada nao muda (PUT do cabecalho recusado, 409) | status=409 {"codigo":"ESTADO_NAO_PERMITE","erro":"A entrada já foi confirmada e não muda","campo":"situacao"}
+PASSOU | NEG o leitor nao confirma (403) | status=403
+PASSOU | NEG o leitor nao manifesta (403) | status=403
+PASSOU | NEG o leitor nao importa XML (403) | status=403
+PASSOU | NEG usuario so da filial B nao ve nem altera a filial A (documento, conferencia, confirmar e upload: 404/403) | doc=404 conf=404 confirmar=404 upload=404
+PASSOU | NEG o XML da filial A enviado para a filial B e recusado (a filial B nao e a destinataria) | status=422 {"erro":"Configure a entrada fiscal da filial (o ambiente) antes de importar","campo":"filial_id"}
+PASSOU | NEG XML adulterado depois de assinado e recusado (422), sem criar documento | status=422 A assinatura do XML não confere; (A assinatura não confere com o conteúdo)
+  ambiente 1 na nota e 2 na filial exigiria reassinar; a mensagem e coberta pelo teste de dominio
+
+TEMPOS (ms) {"a":{"upload":350,"ciencia":4591,"abrirConferencia":335,"itensTotal":188,"confirmar":4070,"ateRecebido":17650},"b":{"upload":173,"ciencia":2996,"abrirConferencia":209,"itensTotal":3335,"confirmar":129,"ateRecebido":10519},"c":{"upload":187,"ciencia":1335,"abrirConferencia":194,"itensTotal":502,"confirmar":4421,"ateRecebido":9082},"d":{"upload":1342,"ciencia":2115,"abrirConferencia":270,"sugestoes":385,"previaLote":84,"aplicarLote":171,"itensTotal":754,"confirmar":724,"ateRecebido":9501}}
+
+87 passou, 2 falhou

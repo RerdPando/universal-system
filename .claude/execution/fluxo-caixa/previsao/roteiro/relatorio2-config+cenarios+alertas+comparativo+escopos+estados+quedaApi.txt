@@ -1,0 +1,103 @@
+== configuracao 1920
+  [config] rolagem horizontal: nao
+  [config] GET duplicado: nenhum | erros console relevantes: nenhum
+== configuracao 1366
+  [config] rolagem horizontal: nao
+  premissa CONSERVADOR salva
+  premissa OTIMISTA salva
+  [config] GET duplicado: nenhum | erros console relevantes: nenhum
+== configuracao 1024
+  [config] rolagem horizontal: nao
+  [config] GET duplicado: nenhum | erros console relevantes: nenhum
+== configuracao 390
+  [config] rolagem horizontal: nao | alvos<44px: button:Fechar(30x32)
+  [config] GET duplicado: nenhum | erros console relevantes: nenhum
+== cenario BASE 1366: saldo fim −R$ 5.682,00 | entradas R$ 1.588,00 | saidas R$ 12.150,00 | menor −R$ 5.682,00
+== cenario CONSERVADOR 1366: saldo fim −R$ 5.682,00 | entradas R$ 1.588,00 | saidas R$ 12.150,00 | menor −R$ 5.682,00
+== cenario OTIMISTA 1366: saldo fim −R$ 5.682,00 | entradas R$ 1.588,00 | saidas R$ 12.150,00 | menor −R$ 5.682,00
+== cenario BASE 390: saldo fim −R$ 5.682,00 | entradas R$ 1.588,00 | saidas R$ 12.150,00 | menor −R$ 5.682,00
+== cenario CONSERVADOR 390: saldo fim −R$ 5.682,00 | entradas R$ 1.588,00 | saidas R$ 12.150,00 | menor −R$ 5.682,00
+== cenario OTIMISTA 390: saldo fim −R$ 5.682,00 | entradas R$ 1.588,00 | saidas R$ 12.150,00 | menor −R$ 5.682,00
+  legenda minimo configurado (conta): 0
+  alertas de saldo minimo visiveis: 0
+== alertas reais: total de cartoes 3
+  reconhecido (badge): 2
+  resolvido (badge): 2 | total apos: 3
+  botoes no alvo: Reconhecer,Resolver,Suprimir…
+  confirmar desabilitado sem justificativa: true
+  suprimido visivel com justificativa: 1 | ainda listado: 1
+  supressao cancelada (texto sumiu): true
+  [alertas] GET duplicado: nenhum | erros console relevantes: nenhum
+  [alertas] rolagem horizontal: nao | alvos<44px: nenhum
+== leitor: Reconhecer/Resolver/Suprimir/Cancelar/Limites/Calcular visiveis: 0
+  [leitor] GET duplicado: nenhum | erros console relevantes: nenhum
+== comparativo: antes 1
+  apos calcular:  | Compara a previsão congelada num dia (snapshot) com o que realmente aconteceu do dia dela até ontem. | Previsão congelada em | 20/11/2026 · 1 cálculo | Recalcular comparativo | Previsto (líquido) | −R$ 650,00 | Realizado (líquido) | −R$ 320,00 | Desvio | +R$ 330,00 | Desvio relativo | +50,77% | Período de 20/11/2026 a 22/11/2026. Cobertura: previsto 61,5% · realizado 83,3%. Calculado em 23/11/2026, 11:10 · versão 1. | Previsto e não realizado: 1 · Realizado e não previsto: 1. | Previsto e realizado por dia e categoria | Dia	Categoria	Previsto	Realizado	Desvio	Desvio % | 21/11/2026	Saída · fornecedor	R$ 400,00	R$ 400,00	R$ 0,00	0% | 22/11/2026	Saída · fornecedor	R$ 250,00	R$ 0,00	−R$ 250,00	−100% | 22/11/2026	Entrada · ou
+  apos recalcular: 20/11/2026 · 2 cálculos
+  [comparativo] rolagem horizontal: nao
+  [comparativo] GET duplicado: nenhum | erros console relevantes: nenhum
+  [comparativo] rolagem horizontal: nao
+  [comparativo] GET duplicado: nenhum | erros console relevantes: nenhum
+  [comparativo] rolagem horizontal: nao
+  [comparativo] GET duplicado: nenhum | erros console relevantes: nenhum
+  [comparativo] rolagem horizontal: nao | alvos<44px: nenhum
+  [comparativo] GET duplicado: nenhum | erros console relevantes: nenhum
+== usuario so da filial A1 (API real): ids de outras empresas/filiais nos corpos
+  forecast branch A1: HTTP 200 | cita empresa/filial de B: false | cita filial A2: false | 
+  alerts branch A1: HTTP 200 | cita empresa/filial de B: false | cita filial A2: false | 
+  forecast empresa A: HTTP 403 | cita empresa/filial de B: false | cita filial A2: false | {"error":{"code":"SCOPE_FORBIDDEN","message":"Você não tem acesso a este escopo.","correlation_id":"a4b192c7-3
+  forecast empresa B: HTTP 403 | cita empresa/filial de B: false | cita filial A2: false | {"error":{"code":"SCOPE_FORBIDDEN","message":"Você não tem acesso a este escopo.","correlation_id":"2abb34d6-6
+  alerts empresa B: HTTP 403 | cita empresa/filial de B: false | cita filial A2: false | {"error":{"code":"SCOPE_FORBIDDEN","message":"Você não tem acesso a este escopo.","correlation_id":"a9918d5f-8
+  snapshots empresa A: HTTP 403 | cita empresa/filial de B: false | cita filial A2: false | {"error":{"code":"SCOPE_FORBIDDEN","message":"Você não tem acesso a este escopo.","correlation_id":"87f1fad1-c
+  forecast grupo: HTTP 403 | cita empresa/filial de B: false | cita filial A2: false | {"error":{"code":"SCOPE_FORBIDDEN","message":"Você não tem acesso a este escopo.","correlation_id":"fac4147f-0
+  soB vendo empresa A: 403 403
+== filialA1 1920: cita empresa B/A na tela? A:false B:false | Previsão de Filial 1.0 · cenário Base
+  [filialA1] rolagem horizontal: nao
+  [filialA1] GET duplicado: nenhum | erros console relevantes: nenhum
+== filialA1 1366: cita empresa B/A na tela? A:false B:false | Previsão de Filial 1.0 · cenário Base
+  [filialA1] rolagem horizontal: nao
+  [filialA1] GET duplicado: nenhum | erros console relevantes: nenhum
+== filialA1 1024: cita empresa B/A na tela? A:false B:false | Previsão de Filial 1.0 · cenário Base
+  [filialA1] rolagem horizontal: nao
+  [filialA1] GET duplicado: nenhum | erros console relevantes: nenhum
+== filialA1 390: cita empresa B/A na tela? A:false B:false | Previsão de Filial 1.0 · cenário Base
+  [filialA1] rolagem horizontal: nao | alvos<44px: nenhum
+  [filialA1] GET duplicado: nenhum | erros console relevantes: nenhum
+== soB 1920: cita empresa B/A na tela? A:false B:false | Previsão de Grupo completo · cenário Base
+  [soB] rolagem horizontal: nao
+  [soB] GET duplicado: nenhum | erros console relevantes: nenhum
+== soB 1366: cita empresa B/A na tela? A:false B:false | Previsão de Grupo completo · cenário Base
+  [soB] rolagem horizontal: nao
+  [soB] GET duplicado: nenhum | erros console relevantes: nenhum
+== soB 1024: cita empresa B/A na tela? A:false B:false | Previsão de Grupo completo · cenário Base
+  [soB] rolagem horizontal: nao
+  [soB] GET duplicado: nenhum | erros console relevantes: nenhum
+== soB 390: cita empresa B/A na tela? A:false B:false | Previsão de Grupo completo · cenário Base
+  [soB] rolagem horizontal: nao | alvos<44px: nenhum
+  [soB] GET duplicado: nenhum | erros console relevantes: nenhum
+  seletor de escopo do usuario filialA1: Meu acesso (padrão) | Filial 1.0
+== sem permissao 1920: inistrador | Financeiro | Fluxo de caixa | Fluxo de caixa | Sem permissão | Você não tem acesso ao fluxo de caixa. Peça a liberação a quem administra o sistema.
+== sem permissao 1366: inistrador | Financeiro | Fluxo de caixa | Fluxo de caixa | Sem permissão | Você não tem acesso ao fluxo de caixa. Peça a liberação a quem administra o sistema.
+== sem permissao 1024: inistrador | Financeiro | Fluxo de caixa | Fluxo de caixa | Sem permissão | Você não tem acesso ao fluxo de caixa. Peça a liberação a quem administra o sistema.
+== sem permissao 390: rador | U1 | Financeiro | Fluxo de caixa | Fluxo de caixa | Sem permissão | Você não tem acesso ao fluxo de caixa. Peça a liberação a quem administra o sistema.
+== 13 semanas
+  [13w] rolagem horizontal: nao
+  [13w] GET duplicado: nenhum | erros console relevantes: nenhum
+  [13w] rolagem horizontal: nao
+  [13w] GET duplicado: nenhum | erros console relevantes: nenhum
+  [13w] rolagem horizontal: nao
+  [13w] GET duplicado: nenhum | erros console relevantes: nenhum
+  [13w] rolagem horizontal: nao | alvos<44px: nenhum
+  [13w] GET duplicado: nenhum | erros console relevantes: nenhum
+== vazio (sem projecao)
+  [vazio] rolagem horizontal: nao
+  [vazio] rolagem horizontal: nao
+  [vazio] rolagem horizontal: nao
+  [vazio] rolagem horizontal: nao | alvos<44px: nenhum
+== fonte ausente: resposta REAL ja vem PARTIAL (ver base); aqui API com status 500 no forecast
+  [erro] rolagem horizontal: nao
+  [erro] rolagem horizontal: nao
+  [erro] rolagem horizontal: nao
+  [erro] rolagem horizontal: nao | alvos<44px: nenhum
+== queda da API ao atualizar: mensagem de erro visivel: true | ainda mostra "Previsão incompleta/Saldo": false
+hosts nao locais bloqueados: fonts.googleapis.com

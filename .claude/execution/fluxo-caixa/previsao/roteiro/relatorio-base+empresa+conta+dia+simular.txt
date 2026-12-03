@@ -1,0 +1,89 @@
+== base grupo 30d 1920
+  [base] rolagem horizontal: nao
+  [base] GET duplicado: nenhum | erros console relevantes: nenhum
+== base grupo 30d 1366
+  [base] rolagem horizontal: nao
+  [base] GET duplicado: nenhum | erros console relevantes: nenhum
+== base grupo 30d 1024
+  [base] rolagem horizontal: nao
+  [base] GET duplicado: nenhum | erros console relevantes: nenhum
+== base grupo 30d 390
+  [base] rolagem horizontal: nao | alvos<44px: nenhum
+  [base] GET duplicado: nenhum | erros console relevantes: nenhum
+== empresa A (alertas reais, comparativo sem calculo) 1920
+  grupos de alerta: 1 | tags de escopo: Empresa · Empresa previsão 1 14620 / Conta · Banco principal 1 (#1) / Empresa · Empresa previsão 1 14620
+  [empresa] rolagem horizontal: nao
+  [empresa] GET duplicado: nenhum | erros console relevantes: nenhum
+== empresa A (alertas reais, comparativo sem calculo) 1366
+  grupos de alerta: 1 | tags de escopo: Empresa · Empresa previsão 1 14620 / Conta · Banco principal 1 (#1) / Empresa · Empresa previsão 1 14620
+  [empresa] rolagem horizontal: nao
+  [empresa] GET duplicado: nenhum | erros console relevantes: nenhum
+== empresa A (alertas reais, comparativo sem calculo) 1024
+  grupos de alerta: 1 | tags de escopo: Empresa · Empresa previsão 1 14620 / Conta · Banco principal 1 (#1) / Empresa · Empresa previsão 1 14620
+  [empresa] rolagem horizontal: nao
+  [empresa] GET duplicado: nenhum | erros console relevantes: nenhum
+== empresa A (alertas reais, comparativo sem calculo) 390
+  grupos de alerta: 1 | tags de escopo: Empresa · Empresa previsão 1 14620 / Conta · Banco principal 1 (#1) / Empresa · Empresa previsão 1 14620
+  [empresa] rolagem horizontal: nao | alvos<44px: nenhum
+  [empresa] GET duplicado: nenhum | erros console relevantes: nenhum
+== escopo conta 1920
+  minimo nao configurado: 3
+  [conta] rolagem horizontal: nao
+  [conta] GET duplicado: nenhum | erros console relevantes: nenhum
+== escopo conta 1366
+  minimo nao configurado: 3
+  [conta] rolagem horizontal: nao
+  [conta] GET duplicado: nenhum | erros console relevantes: nenhum
+== escopo conta 1024
+  minimo nao configurado: 3
+  [conta] rolagem horizontal: nao
+  [conta] GET duplicado: nenhum | erros console relevantes: nenhum
+== escopo conta 390
+  minimo nao configurado: 3
+  [conta] rolagem horizontal: nao | alvos<44px: nenhum
+  [conta] GET duplicado: nenhum | erros console relevantes: nenhum
+== drawer do dia 1920
+  foco ao abrir: {"dentro":true,"tag":"H2","rot":"Composição de 25/11/"} | botao: Ver composição de 25/11/2026
+  [dia] rolagem horizontal: nao
+  foco ao fechar volta para: {"tag":"BUTTON","rot":"Ver composição de 25/11/2026"}
+  [dia] GET duplicado: nenhum | erros console relevantes: nenhum
+== drawer do dia 1366
+  foco ao abrir: {"dentro":true,"tag":"H2","rot":"Composição de 25/11/"} | botao: Ver composição de 25/11/2026
+  [dia] rolagem horizontal: nao
+  foco ao fechar volta para: {"tag":"BUTTON","rot":"Ver composição de 25/11/2026"}
+  [dia] GET duplicado: nenhum | erros console relevantes: nenhum
+== drawer do dia 1024
+  foco ao abrir: {"dentro":true,"tag":"H2","rot":"Composição de 25/11/"} | botao: Ver composição de 25/11/2026
+  [dia] rolagem horizontal: nao
+  foco ao fechar volta para: {"tag":"BUTTON","rot":"Ver composição de 25/11/2026"}
+  [dia] GET duplicado: nenhum | erros console relevantes: nenhum
+== drawer do dia 390
+  foco ao abrir: {"dentro":true,"tag":"H2","rot":"Composição de 25/11/"} | botao: Ver composição de 25/11/2026
+  [dia] rolagem horizontal: nao | alvos<44px: button:Fechar(31x32)
+  foco ao fechar volta para: {"tag":"BUTTON","rot":"Ver composição de 25/11/2026"}
+  [dia] GET duplicado: nenhum | erros console relevantes: nenhum
+== simulacao 1920
+  [sim-form] rolagem horizontal: nao
+  erro de justificativa curta: 1
+  rotulo SIMULADO: 2
+  [sim] rolagem horizontal: nao
+  [sim] GET duplicado: nenhum | erros console relevantes: nenhum
+== simulacao 1366
+  [sim-form] rolagem horizontal: nao
+  erro de justificativa curta: 1
+  rotulo SIMULADO: 2
+  [sim] rolagem horizontal: nao
+  [sim] GET duplicado: nenhum | erros console relevantes: nenhum
+== simulacao 1024
+  [sim-form] rolagem horizontal: nao
+  erro de justificativa curta: 1
+  rotulo SIMULADO: 2
+  [sim] rolagem horizontal: nao
+  [sim] GET duplicado: nenhum | erros console relevantes: nenhum
+== simulacao 390
+  [sim-form] rolagem horizontal: nao | alvos<44px: button:Fechar(30x32)
+  erro de justificativa curta: 1
+  rotulo SIMULADO: 2
+  [sim] rolagem horizontal: nao | alvos<44px: button:Fechar(30x32)
+  [sim] GET duplicado: nenhum | erros console relevantes: nenhum
+hosts nao locais bloqueados: fonts.googleapis.com

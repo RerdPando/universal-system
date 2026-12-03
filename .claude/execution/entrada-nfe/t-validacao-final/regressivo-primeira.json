@@ -1,0 +1,65 @@
+{
+ "log": [
+  {
+   "cenario": "reg caixa 390px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": false,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"2 regioes (1 rolam)\",\"controlesForaDaTela\":3} axeEntrada=[\"color-contrast:1\"]"
+  },
+  {
+   "cenario": "reg acompanhamento 390px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"1 regioes (1 rolam)\",\"controlesForaDaTela\":0} axeEntrada=[]"
+  },
+  {
+   "cenario": "reg prontidao 390px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"0 regioes (0 rolam)\",\"controlesForaDaTela\":0} axeEntrada=[]"
+  },
+  {
+   "cenario": "reg caixa 768px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": false,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"2 regioes (0 rolam)\",\"controlesForaDaTela\":1} axeEntrada=[\"color-contrast:1\"]"
+  },
+  {
+   "cenario": "reg acompanhamento 768px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": false,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"1 regioes (1 rolam)\",\"controlesForaDaTela\":26} axeEntrada=[]"
+  },
+  {
+   "cenario": "reg prontidao 768px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"0 regioes (0 rolam)\",\"controlesForaDaTela\":0} axeEntrada=[]"
+  },
+  {
+   "cenario": "reg caixa 1366px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"2 regioes (1 rolam)\",\"controlesForaDaTela\":0} axeEntrada=[\"color-contrast:2\"]"
+  },
+  {
+   "cenario": "reg acompanhamento 1366px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"1 regioes (0 rolam)\",\"controlesForaDaTela\":0} axeEntrada=[\"color-contrast:1\"]"
+  },
+  {
+   "cenario": "reg prontidao 1366px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"0 regioes (0 rolam)\",\"controlesForaDaTela\":0} axeEntrada=[\"color-contrast:1\"]"
+  },
+  {
+   "cenario": "reg caixa 1920px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"2 regioes (0 rolam)\",\"controlesForaDaTela\":0} axeEntrada=[\"color-contrast:1\"]"
+  },
+  {
+   "cenario": "reg acompanhamento 1920px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"1 regioes (0 rolam)\",\"controlesForaDaTela\":0} axeEntrada=[\"color-contrast:1\"]"
+  },
+  {
+   "cenario": "reg prontidao 1920px: sem rolagem horizontal da pagina, regioes rolaveis acessiveis, nada fora da tela, axe sem violacao estrutural",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regioes\":\"0 regioes (0 rolam)\",\"controlesForaDaTela\":0} axeEntrada=[\"color-contrast:1\"]"
+  }
+ ],
+ "achados": []
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "cenario": "rec1.1 a entrega falha (Core fora): FALHA_DE_ENTREGA, na letra morta, 0 recebimentos",
+  "ok": true,
+  "nota": "status=FALHA_DE_ENTREGA erro=ERRO_TECNICO recebimentos=0"
+ },
+ {
+  "cenario": "rec1.2 aparece na fila da letra morta",
+  "ok": true,
+  "nota": "itens=1"
+ },
+ {
+  "cenario": "rec1.3 reprocessar com a causa presente: tenta, falha, volta a letra morta",
+  "ok": true,
+  "nota": "status=200 erro=Check constraint 'ck_teste_core_fora' is violated."
+ },
+ {
+  "cenario": "rec1.4 segunda tentativa imediata: 429 (espera), sem consumir",
+  "ok": true,
+  "nota": "status=429 {\"proximo_permitido_em\":\"2026-11-16T14:18:58.042Z\",\"erro\":\"O último reprocessamento foi há pouco: aguarde antes de tentar de novo\",\"campo\":\"espera_reprocesso\"}"
+ },
+ {
+  "cenario": "rec1.5 causa corrigida + reprocesso apos a espera: RECEBIDO",
+  "ok": true,
+  "nota": "status=200 RECEBIDO "
+ },
+ {
+  "cenario": "rec1.6 estoque recebido uma vez so",
+  "ok": true,
+  "nota": "recebimentos=1 movimentos=5"
+ },
+ {
+  "cenario": "rec1.7 auditoria: 2 INTEGRACAO_REPROCESSADA com autor e justificativa",
+  "ok": true,
+  "nota": "[[\"INTEGRACAO_REPROCESSADA\",3],[\"INTEGRACAO_REPROCESSADA\",3]]"
+ },
+ {
+  "cenario": "lim.1 duas tentativas manuais consumidas (limite 2), ambas falham",
+  "ok": true,
+  "nota": "status=200/200"
+ },
+ {
+  "cenario": "lim.2 esgotado: contador 2/2, restantes 0, esgotado=true",
+  "ok": true,
+  "nota": "{\"manuais\":2,\"limite\":2,\"restantes\":0,\"esgotado\":true,\"ultimo_em\":\"2026-11-16T14:19:33.636Z\",\"ultimo_por\":3,\"proximo_permitido_em\":\"2026-11-16T14:19:53.636Z\",\"motivo\":{\"codigo\":\"LIMITE_REPROCESSOS_ESGOTADO\",\"mensagem\":\"O limite de 2 reprocessos manuais foi atingido: marque como tratada ou escale a quem decide (fica auditado)\"}}"
+ },
+ {
+  "cenario": "lim.3 esgotado: motivo { LIMITE_REPROCESSOS_ESGOTADO, mensagem }",
+  "ok": true,
+  "nota": "{\"codigo\":\"LIMITE_REPROCESSOS_ESGOTADO\",\"mensagem\":\"O limite de 2 reprocessos manuais foi atingido: marque como tratada ou escale a quem decide (fica auditado)\"}"
+ },
+ {
+  "cenario": "lim.4 terceira tentativa: 409 limite_reprocessos",
+  "ok": true,
+  "nota": "status=409 {\"limite\":2,\"manuais\":2,\"codigo\":\"ESTADO_NAO_PERMITE\",\"erro\":\"O limite de 2 reprocessos manuais desta entrega foi atingido: marque como tratada ou escale a quem"
+ },
+ {
+  "cenario": "lim.5 escalar e tratar auditados (INTEGRACAO_ESCALADA / INTEGRACAO_TRATADA) e nao zeram o contador",
+  "ok": true,
+  "nota": "acoes=INTEGRACAO_REPROCESSADA,INTEGRACAO_REPROCESSADA,INTEGRACAO_ESCALADA,INTEGRACAO_TRATADA manuais=2"
+ },
+ {
+  "cenario": "lim.6 operador nao altera limite/espera pelo corpo (400)",
+  "ok": true,
+  "nota": "status=400"
+ },
+ {
+  "cenario": "lim.7 nenhum recebimento no Core (entrega nunca concluiu)",
+  "ok": true,
+  "nota": ""
+ },
+ {
+  "cenario": "conc.1 10 confirmacoes simultaneas: 1 recebimento e 5 movimentos (nao duplica)",
+  "ok": false,
+  "nota": "codigos={\"200\":7,\"500\":3} recebimentos=0 movimentos=0"
+ },
+ {
+  "cenario": "parte conc (excecao)",
+  "ok": false,
+  "nota": "Error: core-falha quebrar: restrição \"ck_teste_core_fora\" para relação \"core_inbox\" já existe\n\n    at coreFalha (file:///C:/rerd/foodsystem/foodsystem/.claude/execution/entrada-nfe/t-validacao-final/cenarios-api.mjs:10:29)\n    at confirmarEmFalha (file:///C:/rerd/foodsystem/foodsystem/.claude/execution/entrada-nfe/t-validacao-final/cenarios-api.mjs:99:3)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async Object.conc (file:///C:/rerd/foodsystem/foodsys"
+ }
+]

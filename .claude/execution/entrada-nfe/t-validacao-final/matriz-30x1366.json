@@ -1,0 +1,120 @@
+{
+ "log": [
+  {
+   "cenario": "ui-30-1366 1 importar pela caixa (campo de arquivo): aceita",
+   "ok": true,
+   "nota": "1249 ms"
+  },
+  {
+   "cenario": "ui-30-1366 2 abre a gaveta da nota (Precisam de acao) com Ciencia/Confirmar a operacao",
+   "ok": true,
+   "nota": "NF-e 910008 série 1 Fornecedor de Teste Ltda XML disponível R$ 1.642,00 Chave de acesso 5226 1011 44"
+  },
+  {
+   "cenario": "ui-30-1366 A1 axe (WCAG A/AA) com a gaveta aberta: sem violacao fora do shell global",
+   "ok": false,
+   "nota": "[\"color-contrast:19\",\"listitem:1\"] | da entrada: [\"color-contrast:4 .support-card__texto > span ; .company-switcher__info > span\",\"listitem:1 .caixa__resultados > li\"]"
+  },
+  {
+   "cenario": "ui-30-1366 A2 Tab: 25 de 25 ficam dentro da gaveta (foco preso)",
+   "ok": true,
+   "nota": "fora=0"
+  },
+  {
+   "cenario": "ui-30-1366 A3 Shift+Tab continua dentro da gaveta",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "ui-30-1366 A4 dialogo sobre a gaveta: Esc fecha SO o dialogo, a gaveta continua e o foco volta a \"Ciencia da operacao\"",
+   "ok": true,
+   "nota": "abertos=2 foco no dialogo=true depois: gavetas=1 foco=\"Ciência da operação\""
+  },
+  {
+   "cenario": "ui-30-1366 A5 Esc fecha a gaveta e o foco volta ao botao que a abriu (\"Abrir a NF-e ...\")",
+   "ok": true,
+   "nota": "foco=\"Abrir a NF-e 910008/1 de Fornecedor de Te te Ltda\""
+  },
+  {
+   "cenario": "ui-30-1366 A6 regiao rolavel da caixa: role=region, aria-label e tabindex=0",
+   "ok": true,
+   "nota": "{\"role\":\"region\",\"label\":\"Notas recebidas (tabela rolável)\",\"tabindex\":\"0\"}"
+  },
+  {
+   "cenario": "ui-30-1366 A7 leitor de tela: botoes com nome acessivel, abas com role=tab/aria-selected",
+   "ok": true,
+   "nota": "{\"botoesSemNome\":0,\"tabsRole\":5,\"tabpanel\":1,\"selecionadas\":[\"Toda \\n18\"]}"
+  },
+  {
+   "cenario": "ui-30-1366 3 ciencia e confirmacao da operacao (AN simulado)",
+   "ok": true,
+   "nota": "6385 ms"
+  },
+  {
+   "cenario": "ui-30-1366 4 abre a conferencia em pagina inteira",
+   "ok": true,
+   "nota": "/fiscal/entrada/conferir/18"
+  },
+  {
+   "cenario": "ui-30-1366 5 grade de itens: 30 itens, todos sem vinculo (cProd novos)",
+   "ok": false,
+   "nota": "pendentes=25"
+  },
+  {
+   "cenario": "ui-30-1366 5b vinculos pela tela: Buscar sugestoes, escolher, fator, previa e aplicar",
+   "ok": true,
+   "nota": "escolhidos=25; \"Aplicar a 25 itens\"; pendentes depois=0; 15887 ms"
+  },
+  {
+   "cenario": "ui-30-1366 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regiaoRolaH\":182,\"modoCartao\":false,\"linhasNaPagina\":25,\"acoesForaDaTela\":0,\"fatores\":25,\"fatoresCortados\":0,\"larguraFator\":88,\"amostraFator\":[\"1.000000\",\"1.000000\",\"1.000000\",\"1.000000\",\"50.000000\",\"1.000000\"],\"controlesSobrepostos\":0}"
+  },
+  {
+   "cenario": "ui-30-1366 6b fator digitado e Esc desfaz",
+   "ok": true,
+   "nota": "1.000000 -> 1.000000"
+  },
+  {
+   "cenario": "ui-30-1366 6c \"Lotes e custo\" abre o detalhe da linha (inline, aria-expanded)",
+   "ok": true,
+   "nota": "detalhe visivel=true"
+  },
+  {
+   "cenario": "ui-30-1366 7 revisao: todos os itens entram, custo da nota, 0 bloqueios",
+   "ok": true,
+   "nota": "custo esperado 1.642,00; Itens que entram no estoque 30 de 30"
+  },
+  {
+   "cenario": "ui-30-1366 8 confirmar pela tela: \"O estoque ja recebeu\"",
+   "ok": true,
+   "nota": "2138 ms"
+  },
+  {
+   "cenario": "ui-30-1366 9 integracao RECEBIDO",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "ui-30-1366 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos",
+   "ok": true,
+   "nota": "recebimentos=1 itens=30 divergentes=0 valor_total=1642.00 nota=1642.00"
+  },
+  {
+   "cenario": "ui-30-1366 11 aparece na aba Concluidas com o estoque Recebido",
+   "ok": true,
+   "nota": "Estoque recebido\t"
+  },
+  {
+   "cenario": "ui-30-1366 12 reimportar o mesmo XML: tela avisa repetida, 1 documento",
+   "ok": true,
+   "nota": "documentos=1 Repetida"
+  },
+  {
+   "cenario": "ui-30-1366 13 confirmar de novo: nao duplica o recebimento",
+   "ok": true,
+   "nota": "status=200 recebimentos=1"
+  }
+ ],
+ "achados": []
+}

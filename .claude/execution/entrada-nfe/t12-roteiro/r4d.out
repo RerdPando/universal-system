@@ -1,0 +1,78 @@
+PASSOU | c4 NEGATIVO: conferente sem a permissão de operar a integração vê a tela mas SEM botões de ação | botoes=0
+PASSOU | c4 NEGATIVO: o servidor recusa o reprocesso do conferente sem a permissão (403) | status=403
+PASSOU | c4 leitor (só visualizar): acompanhamento abre em leitura sem ações | Fiscal Entradas Acompanhamento Acompanhamento das entradas O que aconteceu depois de confirmar: fiscal, estoque e financ
+Fiscal
+Entradas
+Prontidão
+Pronto para receber notas?
+
+O que já está configurado para conferir e confirmar compras nesta filial, e o que ainda falta.
+
+Verificar de novo
+Pronta para receber notas
+Nenhum bloqueio. 2 aviso(s) não impedem a conferência.
+Conferência de compras
+Estabelecimento fiscal ativo na filial
+Ok
+Configuração da entrada gravada (ambiente homologação; só documentos desse ambiente movimentam o estoque)
+Ok
+2 estoque(s) ativo(s) na filial
+Ok
+Sem estoque padrão: cada conferência exige escolher o estoque da entrada
+Aviso
+
+Escolher um estoque ativo da filial como padrão da entrada
+
+Configuração da entrada fiscal
+
+Sem perfil de operação padrão: cada conferência exige escolher o perfil de entrada
+Aviso
+
+Escolher como padrão um perfil de compra vigente (ou corrigir o perfil)
+
+Configuração da entrada fiscal
+
+Há regra de custo vigente (perfil COMPRA_REVENDA); defina o perfil padrão para a conferência usá-la sem escolha
+Ok
+Escrituração
+Escrituração da EFD não exigida: A filial não está configurada como obrigada à EFD ICMS/IPI
+Ok
+Acesso e permissões
+Você pode importar e conferir notas
+Ok
+Você pode confirmar a entrada no estoque
+Ok
+Você pode publicar a regra de custo
+Ok
+Você pode 
+PASSOU | c5 prontidão da conferência carrega com os itens de verificação | Fiscal Entradas Prontidão Pronto para receber notas? O que já está configurado para conferir e confirmar compras nesta filial, e o que ainda falta. Verificar de novo Pronta para receber notas Nenhum b
+PASSOU | c5 c-prontidao em 1920px: sem rolagem horizontal da página | delta=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\c-prontidao-1920.png
+PASSOU | c5 c-prontidao em 1366px: sem rolagem horizontal da página | delta=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\c-prontidao-1366.png
+PASSOU | c5 c-prontidao em 1024px: sem rolagem horizontal da página | delta=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\c-prontidao-1024.png
+PASSOU | c5 c-prontidao em 390px: sem rolagem horizontal da página | delta=0 C:\Users\Usuario\AppData\Local\Temp\claude\35fd4325b70e4ebd\82255936-e986-4e91-b0e1-cdf0f99bdf68\scratchpad\t12\shots\c-prontidao-390.png
+botões rascunho: 0
+PASSOU | d1 caixa: setas movem entre as abas (padrão de tablist) | aba=Em andamento 3
+PASSOU | d1 caixa: End vai à última aba | Todas 48
+PASSOU | d2 foco visível (outline ou sombra) nos 8 próximos controles após a busca | BUTTON:Filtros > BUTTON:Abrir a NF-e 31047/1 de Fornec > BUTTON:Abrir a NF-e 31041/1 de Fornec > A:Acompanhar estoque > BUTTON:Abrir a NF-e 31040/1 de Fornec > A:Acompanhar estoque > BUTTON:Abrir a NF-e 31039/1 de Fornec > A:Acompanhar estoque
+FALHOU | d3 drawer da nota: o foco entra no painel ao abrir | dentro=false
+PASSOU | d3 drawer da nota: Esc fecha e devolve o foco ao botão que abriu | foco=Abrir a NF-e 31047/1 de Fornecedor de Teste Ltda
+FALHOU | d4 axe (WCAG 2 A/AA) na tela caixa: sem violações sérias/críticas | 1 violações; graves: color-contrast(59) ex=.support-card__texto > span
+FALHOU | d4 axe (WCAG 2 A/AA) na tela acompanhamento: sem violações sérias/críticas | 1 violações; graves: color-contrast(32) ex=.support-card__texto > span
+FALHOU | d4 axe (WCAG 2 A/AA) na tela prontidao: sem violações sérias/críticas | 1 violações; graves: color-contrast(18) ex=.support-card__texto > span
+FALHOU | d4 axe na conferência, passo 1: sem violações sérias/críticas | 1 violações; graves: color-contrast(12) ex=.support-card__texto > span
+FALHOU | d4 axe na conferência, passo 2: sem violações sérias/críticas | 1 violações; graves: color-contrast(11) ex=.support-card__texto > span
+FALHOU | d4 axe na conferência, passo 3: sem violações sérias/críticas | 1 violações; graves: color-contrast(10) ex=.support-card__texto > span
+FALHOU | d4 axe na conferência, passo 4: sem violações sérias/críticas | 2 violações; graves: color-contrast(9) ex=.support-card__texto > span ; scrollable-region-focusable(1) ex=.fiscal__tabela-scroll
+PASSOU | d5 conferência: checkbox de seleção do item responde à barra de espaço | marcado=true
+[
+  {
+    tipo: 'http403',
+    onde: 'conferente @ /#/fiscal/entrada/acompanhamento',
+    texto: 'POST /api/fiscal/entrada/integracao/9/reprocessar'
+  },
+  {
+    tipo: 'console',
+    onde: 'conferente @ /#/fiscal/entrada/acompanhamento',
+    texto: 'Failed to load resource: the server responded with a status of 403 (Forbidden)'
+  }
+]

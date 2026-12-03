@@ -1,0 +1,32 @@
+﻿{
+  "name": "controlplane",
+  "version": "0.1.0",
+  "description": "ControlPlane (CP) - backend de fundação do Sistema Universal / Nuvem V3",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "tsconfig:show": "tsc -p tsconfig.json --showConfig",
+    "db:check": "node --env-file-if-exists=.env dist/src/database/cli.js check",
+    "db:migrate": "node --env-file-if-exists=.env dist/src/database/cli.js migrate",
+    "start": "node --env-file-if-exists=.env dist/src/core/main.js",
+    "cred": "node --env-file-if-exists=.env dist/src/security/cli.js",
+    "test": "npm run build && node --env-file-if-exists=.env --test \"dist/tests/**/*.test.js\"",
+    "test:image": "npm run build && node --env-file-if-exists=.env --test --test-concurrency=1 \"dist/tests/image/*.e2e.js\""
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.4",
+    "@types/pg": "8.23.1",
+    "typescript": "7.0.2"
+  }
+}

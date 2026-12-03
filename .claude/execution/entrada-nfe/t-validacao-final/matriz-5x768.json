@@ -1,0 +1,90 @@
+{
+ "log": [
+  {
+   "cenario": "ui-5-768 1 importar pela caixa (campo de arquivo): aceita",
+   "ok": true,
+   "nota": "1287 ms"
+  },
+  {
+   "cenario": "ui-5-768 2 abre a gaveta da nota (Precisam de acao) com Ciencia/Confirmar a operacao",
+   "ok": true,
+   "nota": "NF-e 910004 série 1 Fornecedor de Teste Ltda XML disponível R$ 254,00 Chave de acesso 5226 1011 4447"
+  },
+  {
+   "cenario": "ui-5-768 3 ciencia e confirmacao da operacao (AN simulado)",
+   "ok": true,
+   "nota": "6953 ms"
+  },
+  {
+   "cenario": "ui-5-768 4 abre a conferencia em pagina inteira",
+   "ok": true,
+   "nota": "/fiscal/entrada/conferir/14"
+  },
+  {
+   "cenario": "ui-5-768 5 grade de itens: 5 itens, todos sem vinculo (cProd novos)",
+   "ok": true,
+   "nota": "pendentes=5"
+  },
+  {
+   "cenario": "ui-5-768 5b vinculos pela tela: Buscar sugestoes, escolher, fator, previa e aplicar",
+   "ok": true,
+   "nota": "escolhidos=5; \"Aplicar a 5 itens\"; pendentes depois=0; 9737 ms"
+  },
+  {
+   "cenario": "ui-5-768 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regiaoRolaH\":0,\"modoCartao\":true,\"linhasNaPagina\":5,\"acoesForaDaTela\":0,\"fatores\":5,\"fatoresCortados\":0,\"larguraFator\":120,\"amostraFator\":[\"1.000000\",\"1.000000\",\"1.000000\",\"1.000000\",\"50.000000\"],\"controlesSobrepostos\":0}"
+  },
+  {
+   "cenario": "ui-5-768 6b fator digitado e Esc desfaz",
+   "ok": true,
+   "nota": "1.000000 -> 1.000000"
+  },
+  {
+   "cenario": "ui-5-768 6c \"Lotes e custo\" abre o detalhe da linha (inline, aria-expanded)",
+   "ok": true,
+   "nota": "detalhe visivel=true"
+  },
+  {
+   "cenario": "ui-5-768 7 revisao: todos os itens entram, custo da nota, 0 bloqueios",
+   "ok": true,
+   "nota": "custo esperado 254,00; Itens que entram no estoque 5 de 5"
+  },
+  {
+   "cenario": "ui-5-768 7b DUAS ABAS confirmam ao mesmo tempo: 1 recebimento; as duas telas terminam em estado coerente (recebeu / ja confirmada / aviso), sem tela de erro generica",
+   "ok": true,
+   "nota": "recebimentos=1; aba1=\"já recebeu\"; aba2=\"já recebeu\""
+  },
+  {
+   "cenario": "ui-5-768 8 confirmar pela tela: \"O estoque ja recebeu\"",
+   "ok": true,
+   "nota": "15644 ms"
+  },
+  {
+   "cenario": "ui-5-768 9 integracao RECEBIDO",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "ui-5-768 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos",
+   "ok": true,
+   "nota": "recebimentos=1 itens=5 divergentes=0 valor_total=254.00 nota=254.00"
+  },
+  {
+   "cenario": "ui-5-768 11 aparece na aba Concluidas com o estoque Recebido",
+   "ok": true,
+   "nota": "Estoque recebido"
+  },
+  {
+   "cenario": "ui-5-768 12 reimportar o mesmo XML: tela avisa repetida, 1 documento",
+   "ok": true,
+   "nota": "documentos=1 Repetida"
+  },
+  {
+   "cenario": "ui-5-768 13 confirmar de novo: nao duplica o recebimento",
+   "ok": true,
+   "nota": "status=200 recebimentos=1"
+  }
+ ],
+ "achados": []
+}

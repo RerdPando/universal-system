@@ -1,0 +1,12 @@
+# Parecer Opus 4 — M1.e (16/11/2026, somente leitura, testes não reexecutados)
+Veredito: Release 2 (M1 dormente, flag desligado) PODE integrar com condições; ativação NÃO ainda.
+Código revisado: 9f92bed0, b161e6b9, 26a3dc2f, d41fd91e, 0dcf9cab, 688074e3, ff724218.
+
+## Condições da Release 2
+- R2-1 (P1, decisão do dono): em `desligado`, ATU:1018-1021 → MOT:1817-1818 → `restaurar --exigir-sem-perda` ainda restaura bancos sozinho quando o `inicio` falha; UPDATEs (status de documento) não mudam contagem e seriam apagados. Correção mínima: sem fence e com banco_mudou, não voltar sozinho (FalhaIrrecuperavel com código próprio) ou aceite explícito do dono.
+- R2-2 (P1): `voltar()` antigo troca os programas (destrocar) ANTES do gate e não grava resumo.volta; "Tentar de novo" pode subir N-1 sobre banco N. Correção: restauracao-gate antes do destrocar quando banco_mudou + gravar resumo.volta{iniciada,comBanco} antes do parar.
+- R2-3: rodada real no Windows (atualizar, religar, voltar sem/com banco) com os binários da R2: MoveFileExW WRITE_THROUGH em todo journal (JOU:223-238), marcador do destrocar, 2 verbos novos no preparar.
+- R2-4 (P3): diferenças no desligado a documentar: fence-politica --ler com falha bloqueia; erro de leitura do journal bloqueia; `exigir` na R2 adia tudo.
+
+## Só ativação
+A1 P1-B+P2-L (queda zera estatísticas ⇒ nao_verificavel ⇒ bloqueado sem saída humana; precisa de xmin/contagem, verbo auditado que encerre `bloqueado`, tela) · A2 trava própria contra volta automática com banco, separada das mínimas · A3 executor de Encerrar{Concluida|Cancelada} · A4 retrato do religar absorve escrita de boot não verificado (gravar sequencia usada antes do iniciar) · A5 gate antes do destrocar sem hash/chaves (BACKUP_ALTERADO, CHAVES_DIFERENTES, BACKUP_INVALIDO só no restaurar) · A6 /saude/verificacao nunca chamada · A7 Rust só olha código de saída do verificar-bancos (não lê [criterios]/naoAvaliados; L9 nunca avaliado no religar sem --versao) · A8 só VERIFICACAO_REPROVADA deveria gravar bloqueado · A9 `exigir` vira desligado em silêncio (falha de capacidades; condutor que não reconcilia) · A10 falha após fence --ligar deixa 503 (desfazer na hora) · A11 P2-A, P2-G, P2-J, P2-N · A12 menores (volta tirada da ação pedida, LigarFenceAntes sem executor, falhas>0 reprova observação, 3 tentativas recusadas, campos desconhecidos perdidos em Condutor/Capacidades/PassoJournal, Setup antigo à mão).

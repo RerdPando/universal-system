@@ -1,0 +1,50 @@
+{
+ "log": [
+  {
+   "cenario": "ui-30-390 1 importar pela caixa (campo de arquivo): aceita",
+   "ok": true,
+   "nota": "1326 ms"
+  },
+  {
+   "cenario": "ui-30-390 2 abre a gaveta da nota (Precisam de acao) com Ciencia/Confirmar a operacao",
+   "ok": true,
+   "nota": "NF-e 910002 série 1 Fornecedor de Teste Ltda XML disponível R$ 1.642,00 Chave de acesso 5226 1011 44"
+  },
+  {
+   "cenario": "ui-30-390 3 ciencia e confirmacao da operacao (AN simulado)",
+   "ok": true,
+   "nota": "6976 ms"
+  },
+  {
+   "cenario": "ui-30-390 4 abre a conferencia em pagina inteira",
+   "ok": true,
+   "nota": "/fiscal/entrada/conferir/16"
+  },
+  {
+   "cenario": "ui-30-390 5 grade de itens: 30 itens, todos sem vinculo (cProd novos)",
+   "ok": false,
+   "nota": "pendentes=25"
+  },
+  {
+   "cenario": "ui-30-390 5b vinculos aplicados em lote pela API (a tela de sugestoes foi exercitada nas notas de 5 itens e na de 30 a 1366)",
+   "ok": true,
+   "nota": "status=200"
+  },
+  {
+   "cenario": "ui-30-390 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regiaoRolaH\":0,\"modoCartao\":true,\"linhasNaPagina\":25,\"acoesForaDaTela\":0,\"fatores\":25,\"fatoresCortados\":0,\"larguraFator\":120,\"amostraFator\":[\"1.000000\",\"1.000000\",\"1.000000\",\"1.000000\",\"50.000000\",\"1.000000\"],\"controlesSobrepostos\":0}"
+  },
+  {
+   "cenario": "ui-30-390 6b fator digitado e Esc desfaz",
+   "ok": true,
+   "nota": "1.000000 -> 1.000000"
+  },
+  {
+   "cenario": "ui-30-390 EXCECAO",
+   "ok": false,
+   "nota": "locator.click: Error: strict mode violation: getByRole('button', { name: 'Abrir lotes, ajuste e custo do item 1' }) resolved to 11 elements:\n    1) <button type=\"button\" aria-expanded=\"false\" class=\"botao botao--ghost\" aria-controls=\"conf-detalhe-1\" aria-label=\"Abrir lotes, ajuste e custo do item 1\">…</button> aka getByRole('button', { name: 'Abrir lotes, ajuste e custo do item 1', exact: true })\n    2) <button type=\"button\" aria-expanded=\"false\" class=\"botao botao--ghost\" aria-controls=\"conf-detalhe-10\" aria-label=\"Abrir lotes, ajuste e custo do item 10\">…</button> aka getByRole('button', { n"
+  }
+ ],
+ "achados": []
+}

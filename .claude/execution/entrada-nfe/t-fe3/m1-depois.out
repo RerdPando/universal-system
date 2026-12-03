@@ -1,0 +1,12 @@
+depois 390 5 paginaRolaH 0 regiao 324/324 cartao true acoesFora 0 fatorCortado 0 larg 120 null
+depois 390 30 paginaRolaH 0 regiao 324/324 cartao true acoesFora 0 fatorCortado 0 larg 120 null
+depois 390 100 paginaRolaH 0 regiao 324/324 cartao true acoesFora 0 fatorCortado 0 larg 120 null
+depois 768 5 paginaRolaH 0 regiao 702/702 cartao true acoesFora 0 fatorCortado 0 larg 120 null
+depois 768 30 paginaRolaH 0 regiao 702/702 cartao true acoesFora 0 fatorCortado 0 larg 120 null
+depois 768 100 paginaRolaH 0 regiao 702/702 cartao true acoesFora 0 fatorCortado 0 larg 120 null
+depois 1366 5 paginaRolaH 0 regiao 1171/1024 cartao false acoesFora 0 fatorCortado 0 larg 88 {"esquerdaSemRolar":1209,"esquerdaRoladoAoFim":1209}
+depois 1366 30 paginaRolaH 0 regiao 1201/1024 cartao false acoesFora 0 fatorCortado 0 larg 88 {"esquerdaSemRolar":1209,"esquerdaRoladoAoFim":1209}
+depois 1366 100 paginaRolaH 0 regiao 1201/1024 cartao false acoesFora 0 fatorCortado 0 larg 88 {"esquerdaSemRolar":1209,"esquerdaRoladoAoFim":1209}
+depois 1920 5 paginaRolaH 0 regiao 1218/1218 cartao false acoesFora 0 fatorCortado 0 larg 88 null
+depois 1920 30 paginaRolaH 0 regiao 1218/1218 cartao false acoesFora 0 fatorCortado 0 larg 88 null
+depois 1920 100 paginaRolaH 0 regiao 1218/1218 cartao false acoesFora 0 fatorCortado 0 larg 88 null

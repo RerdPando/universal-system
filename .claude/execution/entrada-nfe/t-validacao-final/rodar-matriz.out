@@ -1,0 +1,34 @@
+PASSOU | ui-5-390 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+5x390: 16 passou, 0 falhou; marcas {"importar":1239,"manifestacao":5816,"vinculosTela":9637,"confirmar":1651}
+[]
+PASSOU | ui-5-768 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+5x768: 17 passou, 0 falhou; marcas {"importar":1287,"manifestacao":6953,"vinculosTela":9737,"confirmar":15644}
+[]
+PASSOU | ui-5-1920 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+5x1920: 16 passou, 0 falhou; marcas {"importar":1271,"manifestacao":6388,"vinculosTela":9851,"confirmar":1773}
+[]
+    2) <button type="button" aria-expanded="false" class="botao botao--ghost" aria-controls="conf-detalhe-10" aria-label="Abrir lotes, ajuste e custo do item 10">…</button> aka getByRole('button', {
+30x390: 7 passou, 2 falhou; marcas {"importar":1326,"manifestacao":6976}
+[]
+    2) <button type="button" aria-expanded="false" class="botao botao--ghost" aria-controls="conf-detalhe-10" aria-label="Abrir lotes, ajuste e custo do item 10">…</button> aka getByRole('button', {
+30x768: 7 passou, 2 falhou; marcas {"importar":1274,"manifestacao":9673}
+[]
+PASSOU | ui-30-1366 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+30x1366: 21 passou, 2 falhou; marcas {"importar":1249,"manifestacao":6385,"vinculosTela":15887,"confirmar":2138}
+[]
+PASSOU | ui-30-1920 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+30x1920: 16 passou, 0 falhou; marcas {"importar":1409,"manifestacao":5866,"confirmar":2829}
+[]
+PASSOU | ui-100-390 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+100x390: 15 passou, 1 falhou; marcas {"importar":1250,"manifestacao":7122,"confirmar":3907}
+[]
+PASSOU | ui-100-768 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+100x768: 14 passou, 2 falhou; marcas {"importar":1269,"manifestacao":7273,"confirmar":3272}
+[]
+PASSOU | ui-100-1366 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+100x1366: 18 passou, 2 falhou; marcas {"importar":1264,"manifestacao":5943,"confirmar":2695}
+[]
+PASSOU | ui-100-1920 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos | recebimentos=1 itens=100 divergentes=0 valor_total=5745.00 nota=5745.00
+PASSOU | ui-100-1920 11 aparece na aba Concluidas com o estoque Recebido | Estoque recebido	
+PASSOU | ui-100-1920 12 reimportar o mesmo XML: tela avisa repetida, 1 documento | documentos=1 Repetida
+FIM

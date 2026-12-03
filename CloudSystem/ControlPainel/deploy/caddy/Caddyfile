@@ -1,0 +1,34 @@
+# ControlPlane - Caddy de referencia (CP03). Termina o HTTPS e repassa ao backend em loopback.
+#
+# Variaveis de ambiente (todas com padrao de desenvolvimento):
+#   CP_SITE_ADDRESS  nome atendido. Padrao: cp.localhost (certificado de CA local, sem dominio publico).
+#   CP_UPSTREAM      onde o backend escuta. Padrao: 127.0.0.1:3010. O backend nunca e publicado direto.
+#
+# Em producao, troque `tls internal` por certificado emitido para o dominio real
+# (fora do escopo do CP03: nao emite certificado publico nem altera firewall).
+{
+	# Sem painel de administracao do Caddy exposto.
+	admin off
+}
+
+{$CP_SITE_ADDRESS:cp.localhost} {
+	tls internal
+
+	# HTTP em texto claro (porta 80) apenas redireciona para HTTPS: nunca chega ao backend.
+	# O Caddy envia X-Forwarded-Proto/-For/-Host e substitui valores vindos do cliente.
+	reverse_proxy {$CP_UPSTREAM:127.0.0.1:3010} {
+		header_up X-Forwarded-Proto {scheme}
+		header_up -X-Forwarded-Host
+	}
+
+	request_body {
+		max_size 64KB
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+
+	# Sem log de acesso: o cabecalho Authorization nao pode ir para arquivos de log.
+}

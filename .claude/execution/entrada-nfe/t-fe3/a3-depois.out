@@ -1,0 +1,112 @@
+depois AXE caixa-1366 total color-contrast:51 | da entrada: color-contrast:1
+depois AXE caixa-390 total button-name:1 color-contrast:46 | da entrada: color-contrast:1
+depois AXE dialogo-flag total color-contrast:50 | da entrada: color-contrast:2
+depois AXE caixa-gaveta total color-contrast:55 | da entrada: color-contrast:4
+depois AXE acomp-1366 total color-contrast:34 | da entrada: nenhuma
+depois AXE acomp-390 total button-name:1 color-contrast:29 | da entrada: nenhuma
+depois AXE acomp-gaveta total color-contrast:35 | da entrada: nenhuma
+depois AXE acomp-dialogo-reprocessar total color-contrast:35 | da entrada: color-contrast:1
+depois AXE conf-cabecalho-1366 total color-contrast:11 | da entrada: color-contrast:2
+depois AXE conf-itens-1366 total color-contrast:34 | da entrada: nenhuma
+depois AXE conf-escrituracao-1366 total color-contrast:9 | da entrada: nenhuma
+depois AXE conf-revisao-1366 total color-contrast:9 | da entrada: nenhuma
+depois AXE conf-itens-390 total button-name:1 color-contrast:31 | da entrada: nenhuma
+depois AXE conf-itens-detalhe-linha total color-contrast:34 | da entrada: nenhuma
+depois AXE conf-sugestoes total color-contrast:57 | da entrada: nenhuma
+{
+ "caixaRegiao": {
+  "role": "region",
+  "label": "Notas recebidas (tabela rolável)",
+  "tabindex": "0",
+  "rolavel1366": false
+ },
+ "caixaRegiaoPorTab": {
+  "aria": "Notas recebidas (tabela rolável)",
+  "outline": "solid 2px rgb(255, 90, 0)"
+ },
+ "caixaRegiao390": {
+  "rolavel": false,
+  "tabindex": "0"
+ },
+ "dialogoFlagAbre": {
+  "tag": "BUTTON",
+  "label": "Cancelar",
+  "dentroDoDialogo": true
+ },
+ "dialogoFlagFecha": {
+  "tag": "BUTTON",
+  "label": "Voltar à tela anterior",
+  "dentroDoDialogo": false,
+  "testid": "alternar-caixa-nova"
+ },
+ "gavetaCaixaAbre": {
+  "tag": "H2",
+  "label": "NF-e 31050 série 1",
+  "dentroDoDialogo": true,
+  "gavetas": 1
+ },
+ "gavetaCaixaTab25": {
+  "sempreDentro": true,
+  "foraDaGaveta": 0
+ },
+ "gavetaCaixaShiftTab": true,
+ "dialogoSobreGavetaCaixa": {
+  "dialogosAbertos": 2,
+  "foco": {
+   "tag": "BUTTON",
+   "label": "Cancelar",
+   "dentroDoDialogo": true
+  }
+ },
+ "dialogoSobreGavetaCaixaAposEsc": {
+  "gavetaAindaAberta": true,
+  "dialogosAbertos": 1,
+  "foco": {
+   "tag": "BUTTON",
+   "label": "Ciência da operação",
+   "dentroDoDialogo": true
+  }
+ },
+ "gavetaCaixaFecha": {
+  "tag": "BUTTON",
+  "label": "Abrir a NF-e 31050/1 de Fornecedor de Teste Ltda",
+  "dentroDoDialogo": false,
+  "abridorEsperado": "Abrir a NF-e 31050/1 de Fornecedor de Teste Ltda",
+  "gavetaFechou": true
+ },
+ "acompRegiao": {
+  "role": "region",
+  "label": "Entradas confirmadas e integração (tabela rolável)",
+  "tabindex": "0",
+  "rolavel1366": false
+ },
+ "acompRegiao390": {
+  "rolavel": true,
+  "tabindex": "0"
+ },
+ "gavetaAcompAbre": {
+  "tag": "H2",
+  "label": "Nota 31045/1",
+  "dentroDoDialogo": true,
+  "gavetas": 1
+ },
+ "dialogoSobreGaveta": "sem acao com dialogo nesta gaveta",
+ "gavetaAcompFecha": {
+  "tag": "BUTTON",
+  "label": "Ver detalhe da nota 31045",
+  "dentroDoDialogo": false,
+  "abridorEsperado": "Ver detalhe da nota 31045",
+  "gavetaFechou": true
+ },
+ "reprocessarAbre": {
+  "tag": "TEXTAREA",
+  "label": "acomp-justificativa",
+  "dentroDoDialogo": true
+ },
+ "reprocessarFecha": {
+  "tag": "BUTTON",
+  "label": "Reprocessar entrega: nota 31043",
+  "dentroDoDialogo": false,
+  "abridorEsperado": "Reprocessar entrega: nota 31043"
+ }
+}

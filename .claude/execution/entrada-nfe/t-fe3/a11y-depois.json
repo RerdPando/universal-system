@@ -1,0 +1,253 @@
+{
+ "axe": {
+  "caixa-1366": {
+   "total": [
+    "color-contrast:51"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".botao--primary > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "caixa-390": {
+   "total": [
+    "button-name:1",
+    "color-contrast:46"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".botao--primary > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "dialogo-flag": {
+   "total": [
+    "color-contrast:50"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 2,
+     "amostra": [
+      ".fiscal__acoes > .botao--primary.botao > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight",
+      ".dialog__acoes > .botao--primary.botao > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "caixa-gaveta": {
+   "total": [
+    "color-contrast:55"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 4,
+     "amostra": [
+      ".fiscal__acoes > .botao--primary.botao > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight",
+      ".botao--primary.botao:nth-child(1) > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight",
+      ".botao--primary.botao:nth-child(2) > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "acomp-1366": {
+   "total": [
+    "color-contrast:34"
+   ],
+   "daEntrada": []
+  },
+  "acomp-390": {
+   "total": [
+    "button-name:1",
+    "color-contrast:29"
+   ],
+   "daEntrada": []
+  },
+  "acomp-gaveta": {
+   "total": [
+    "color-contrast:35"
+   ],
+   "daEntrada": []
+  },
+  "acomp-dialogo-reprocessar": {
+   "total": [
+    "color-contrast:35"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 1,
+     "amostra": [
+      ".botao--primary > span => Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #ff5a00, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "conf-cabecalho-1366": {
+   "total": [
+    "color-contrast:11"
+   ],
+   "daEntrada": [
+    {
+     "id": "color-contrast",
+     "impacto": "serious",
+     "n": 2,
+     "amostra": [
+      "#_r_s_ > .select-pesquisavel__value.select-pesquisavel__value--placeholder => Element has insufficient color contrast of 3.13 (foreground color: #8b929e, background color: #ffffff, font size: 10.5pt (14px), font weight",
+      "#_r_t_ > .select-pesquisavel__value.select-pesquisavel__value--placeholder => Element has insufficient color contrast of 3.13 (foreground color: #8b929e, background color: #ffffff, font size: 10.5pt (14px), font weight"
+     ]
+    }
+   ]
+  },
+  "conf-itens-1366": {
+   "total": [
+    "color-contrast:34"
+   ],
+   "daEntrada": []
+  },
+  "conf-escrituracao-1366": {
+   "total": [
+    "color-contrast:9"
+   ],
+   "daEntrada": []
+  },
+  "conf-revisao-1366": {
+   "total": [
+    "color-contrast:9"
+   ],
+   "daEntrada": []
+  },
+  "conf-itens-390": {
+   "total": [
+    "button-name:1",
+    "color-contrast:31"
+   ],
+   "daEntrada": []
+  },
+  "conf-itens-detalhe-linha": {
+   "total": [
+    "color-contrast:34"
+   ],
+   "daEntrada": []
+  },
+  "conf-sugestoes": {
+   "total": [
+    "color-contrast:57"
+   ],
+   "daEntrada": []
+  }
+ },
+ "foco": {
+  "caixaRegiao": {
+   "role": "region",
+   "label": "Notas recebidas (tabela rolável)",
+   "tabindex": "0",
+   "rolavel1366": false
+  },
+  "caixaRegiaoPorTab": {
+   "aria": "Notas recebidas (tabela rolável)",
+   "outline": "solid 2px rgb(255, 90, 0)"
+  },
+  "caixaRegiao390": {
+   "rolavel": false,
+   "tabindex": "0"
+  },
+  "dialogoFlagAbre": {
+   "tag": "BUTTON",
+   "label": "Cancelar",
+   "dentroDoDialogo": true
+  },
+  "dialogoFlagFecha": {
+   "tag": "BUTTON",
+   "label": "Voltar à tela anterior",
+   "dentroDoDialogo": false,
+   "testid": "alternar-caixa-nova"
+  },
+  "gavetaCaixaAbre": {
+   "tag": "H2",
+   "label": "NF-e 31050 série 1",
+   "dentroDoDialogo": true,
+   "gavetas": 1
+  },
+  "gavetaCaixaTab25": {
+   "sempreDentro": true,
+   "foraDaGaveta": 0
+  },
+  "gavetaCaixaShiftTab": true,
+  "dialogoSobreGavetaCaixa": {
+   "dialogosAbertos": 2,
+   "foco": {
+    "tag": "BUTTON",
+    "label": "Cancelar",
+    "dentroDoDialogo": true
+   }
+  },
+  "dialogoSobreGavetaCaixaAposEsc": {
+   "gavetaAindaAberta": true,
+   "dialogosAbertos": 1,
+   "foco": {
+    "tag": "BUTTON",
+    "label": "Ciência da operação",
+    "dentroDoDialogo": true
+   }
+  },
+  "gavetaCaixaFecha": {
+   "tag": "BUTTON",
+   "label": "Abrir a NF-e 31050/1 de Fornecedor de Teste Ltda",
+   "dentroDoDialogo": false,
+   "abridorEsperado": "Abrir a NF-e 31050/1 de Fornecedor de Teste Ltda",
+   "gavetaFechou": true
+  },
+  "acompRegiao": {
+   "role": "region",
+   "label": "Entradas confirmadas e integração (tabela rolável)",
+   "tabindex": "0",
+   "rolavel1366": false
+  },
+  "acompRegiao390": {
+   "rolavel": true,
+   "tabindex": "0"
+  },
+  "gavetaAcompAbre": {
+   "tag": "H2",
+   "label": "Nota 31045/1",
+   "dentroDoDialogo": true,
+   "gavetas": 1
+  },
+  "dialogoSobreGaveta": "sem acao com dialogo nesta gaveta",
+  "gavetaAcompFecha": {
+   "tag": "BUTTON",
+   "label": "Ver detalhe da nota 31045",
+   "dentroDoDialogo": false,
+   "abridorEsperado": "Ver detalhe da nota 31045",
+   "gavetaFechou": true
+  },
+  "reprocessarAbre": {
+   "tag": "TEXTAREA",
+   "label": "acomp-justificativa",
+   "dentroDoDialogo": true
+  },
+  "reprocessarFecha": {
+   "tag": "BUTTON",
+   "label": "Reprocessar entrega: nota 31043",
+   "dentroDoDialogo": false,
+   "abridorEsperado": "Reprocessar entrega: nota 31043"
+  }
+ },
+ "achados": []
+}

@@ -1,0 +1,25 @@
+PASSOU | ui-30-1366 1 importar pela caixa (campo de arquivo): aceita | 1249 ms
+PASSOU | ui-30-1366 2 abre a gaveta da nota (Precisam de acao) com Ciencia/Confirmar a operacao | NF-e 910008 série 1 Fornecedor de Teste Ltda XML disponível R$ 1.642,00 Chave de acesso 5226 1011 44
+FALHOU | ui-30-1366 A1 axe (WCAG A/AA) com a gaveta aberta: sem violacao fora do shell global | ["color-contrast:19","listitem:1"] | da entrada: ["color-contrast:4 .support-card__texto > span ; .company-switcher__info > span","listitem:1 .caixa__resultados > li"]
+PASSOU | ui-30-1366 A2 Tab: 25 de 25 ficam dentro da gaveta (foco preso) | fora=0
+PASSOU | ui-30-1366 A3 Shift+Tab continua dentro da gaveta | 
+PASSOU | ui-30-1366 A4 dialogo sobre a gaveta: Esc fecha SO o dialogo, a gaveta continua e o foco volta a "Ciencia da operacao" | abertos=2 foco no dialogo=true depois: gavetas=1 foco="Ciência da operação"
+PASSOU | ui-30-1366 A5 Esc fecha a gaveta e o foco volta ao botao que a abriu ("Abrir a NF-e ...") | foco="Abrir a NF-e 910008/1 de Fornecedor de Te te Ltda"
+PASSOU | ui-30-1366 A6 regiao rolavel da caixa: role=region, aria-label e tabindex=0 | {"role":"region","label":"Notas recebidas (tabela rolável)","tabindex":"0"}
+PASSOU | ui-30-1366 A7 leitor de tela: botoes com nome acessivel, abas com role=tab/aria-selected | {"botoesSemNome":0,"tabsRole":5,"tabpanel":1,"selecionadas":["Toda \n18"]}
+PASSOU | ui-30-1366 3 ciencia e confirmacao da operacao (AN simulado) | 6385 ms
+PASSOU | ui-30-1366 4 abre a conferencia em pagina inteira | /fiscal/entrada/conferir/18
+FALHOU | ui-30-1366 5 grade de itens: 30 itens, todos sem vinculo (cProd novos) | pendentes=25
+PASSOU | ui-30-1366 5b vinculos pela tela: Buscar sugestoes, escolher, fator, previa e aplicar | escolhidos=25; "Aplicar a 25 itens"; pendentes depois=0; 15887 ms
+PASSOU | ui-30-1366 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina | {"paginaRolaH":0,"regiaoRolaH":182,"modoCartao":false,"linhasNaPagina":25,"acoesForaDaTela":0,"fatores":25,"fatoresCortados":0,"larguraFator":88,"amostraFator":["1.000000","1.000000","1.000000","1.000000","50.000000","1.000000"],"controlesSobrepostos":0}
+PASSOU | ui-30-1366 6b fator digitado e Esc desfaz | 1.000000 -> 1.000000
+PASSOU | ui-30-1366 6c "Lotes e custo" abre o detalhe da linha (inline, aria-expanded) | detalhe visivel=true
+PASSOU | ui-30-1366 7 revisao: todos os itens entram, custo da nota, 0 bloqueios | custo esperado 1.642,00; Itens que entram no estoque 30 de 30
+PASSOU | ui-30-1366 8 confirmar pela tela: "O estoque ja recebeu" | 2138 ms
+PASSOU | ui-30-1366 9 integracao RECEBIDO | 
+PASSOU | ui-30-1366 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos | recebimentos=1 itens=30 divergentes=0 valor_total=1642.00 nota=1642.00
+PASSOU | ui-30-1366 11 aparece na aba Concluidas com o estoque Recebido | Estoque recebido	
+PASSOU | ui-30-1366 12 reimportar o mesmo XML: tela avisa repetida, 1 documento | documentos=1 Repetida
+PASSOU | ui-30-1366 13 confirmar de novo: nao duplica o recebimento | status=200 recebimentos=1
+30x1366: 21 passou, 2 falhou; marcas {"importar":1249,"manifestacao":6385,"vinculosTela":15887,"confirmar":2138}
+[]

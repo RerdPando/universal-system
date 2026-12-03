@@ -1,0 +1,52 @@
+[
+ {
+  "cenario": "cx.1 item 1 em CX com fator 12 (CX->UN)",
+  "ok": true,
+  "nota": "status=200 "
+ },
+ {
+  "cenario": "cx.2 Core: 2 CX x 12 = 24 UN, custo total 12,00, unitario 0,50",
+  "ok": true,
+  "nota": "{\"quantidade\":\"24.000000\",\"custo_unitario\":\"0.500000\",\"custo_total\":\"12.00\"}"
+ },
+ {
+  "cenario": "lote.1 item 1 trocado para o produto que controla lote",
+  "ok": true,
+  "nota": "status=200 "
+ },
+ {
+  "cenario": "lote.2 lote do XML aceito (previa + aplicar)",
+  "ok": true,
+  "nota": "status=200 "
+ },
+ {
+  "cenario": "lote.3 item 1 com o lote LT2611A",
+  "ok": true,
+  "nota": "[{\"id\":3,\"numero\":\"LT2611A\",\"fabricacao\":\"2026-10-05\",\"validade\":\"2027-06-30\",\"quantidade\":\"2.000000\",\"origem\":\"XML\"}]"
+ },
+ {
+  "cenario": "lote.4 Core gravou o lote com a validade do XML",
+  "ok": true,
+  "nota": "{\"lote\":\"LT2611A\",\"data_validade\":\"2027-06-30T03:00:00.000Z\",\"quantidade\":\"2.000000\",\"custo_total\":\"12.00\"}"
+ },
+ {
+  "cenario": "parte recuperacao (excecao)",
+  "ok": false,
+  "nota": "Error: confirmar em falha: 422 {\"pendencias\":[\"Item 3: o item 4 do cadastro não existe mais ou está inativo\"],\"pendencias_detalhe\":[{\"codigo\":\"ITEM_CADASTRO_INATIVO\",\"nivel\":\"BLOQUEANTE\",\"origem\":\"CONFERENCIA\",\"escopo\":\"ITEM\",\"numero_item\":3,\"item_id\":4,\"mensagem\":\"Item 3: o item 4 do cadastro não existe mais ou está inativo\",\"acao_sugerida\":{\"codigo\":\"REFAZER_VINCULO\",\"rotulo\":\"Refazer o vínculo do item\"},\"alvo\":{\"secao\":\"ITEM\",\"campo\":\"item_id\"}}],\"avisos_detalhe\":[{\"codigo\":\"DOC_AUTORIZACAO_N"
+ },
+ {
+  "cenario": "parte limite (excecao)",
+  "ok": false,
+  "nota": "Error: confirmar em falha: 422 {\"pendencias\":[\"Item 1: vincule ao item do cadastro\",\"Item 2: vincule ao item do cadastro\",\"Item 3: vincule ao item do cadastro\",\"Item 4: vincule ao item do cadastro\",\"Item 5: vincule ao item do cadastro\"],\"pendencias_detalhe\":[{\"codigo\":\"ITEM_SEM_VINCULO\",\"nivel\":\"BLOQUEANTE\",\"origem\":\"CONFERENCIA\",\"escopo\":\"ITEM\",\"numero_item\":1,\"item_id\":null,\"mensagem\":\"Item 1: vincule ao item do cadastro\",\"acao_sugerida\":{\"codigo\":\"VINCULAR_PRODUTO\",\"rotulo\":\"Vincular ao item "
+ },
+ {
+  "cenario": "conc.1 10 confirmacoes simultaneas: 1 recebimento e 5 movimentos (nao duplica)",
+  "ok": false,
+  "nota": "codigos={\"422\":10} recebimentos=0 movimentos=0"
+ },
+ {
+  "cenario": "parte conc (excecao)",
+  "ok": false,
+  "nota": "Error: confirmar em falha: 422 {\"pendencias\":[\"Item 1: vincule ao item do cadastro\",\"Item 2: vincule ao item do cadastro\",\"Item 3: vincule ao item do cadastro\",\"Item 4: vincule ao item do cadastro\",\"Item 5: vincule ao item do cadastro\"],\"pendencias_detalhe\":[{\"codigo\":\"ITEM_SEM_VINCULO\",\"nivel\":\"BLOQUEANTE\",\"origem\":\"CONFERENCIA\",\"escopo\":\"ITEM\",\"numero_item\":1,\"item_id\":null,\"mensagem\":\"Item 1: vincule ao item do cadastro\",\"acao_sugerida\":{\"codigo\":\"VINCULAR_PRODUTO\",\"rotulo\":\"Vincular ao item "
+ }
+]

@@ -1,0 +1,85 @@
+{
+ "log": [
+  {
+   "cenario": "ui-30-1920 1 importar pela caixa (campo de arquivo): aceita",
+   "ok": true,
+   "nota": "1409 ms"
+  },
+  {
+   "cenario": "ui-30-1920 2 abre a gaveta da nota (Precisam de acao) com Ciencia/Confirmar a operacao",
+   "ok": true,
+   "nota": "NF-e 910011 série 1 Fornecedor de Teste Ltda XML disponível R$ 1.642,00 Chave de acesso 5226 1011 44"
+  },
+  {
+   "cenario": "ui-30-1920 3 ciencia e confirmacao da operacao (AN simulado)",
+   "ok": true,
+   "nota": "5866 ms"
+  },
+  {
+   "cenario": "ui-30-1920 4 abre a conferencia em pagina inteira",
+   "ok": true,
+   "nota": "/fiscal/entrada/conferir/19"
+  },
+  {
+   "cenario": "ui-30-1920 5 grade de itens: 30 itens, todos sem vinculo (cProd novos); o contador 'So com pendencia' mostra 25 (so a pagina de 25 linhas - achado F-2)",
+   "ok": true,
+   "nota": "pendentes no contador=25 de 30 itens"
+  },
+  {
+   "cenario": "ui-30-1920 5b vinculos aplicados em lote pela API (a tela de sugestoes foi exercitada nas notas de 5 itens e na de 30 a 1366)",
+   "ok": true,
+   "nota": "status=200"
+  },
+  {
+   "cenario": "ui-30-1920 6 grade: acoes visiveis, fator completo, sem sobreposicao, sem rolagem da pagina",
+   "ok": true,
+   "nota": "{\"paginaRolaH\":0,\"regiaoRolaH\":0,\"modoCartao\":false,\"linhasNaPagina\":25,\"acoesForaDaTela\":0,\"fatores\":25,\"fatoresCortados\":0,\"larguraFator\":88,\"amostraFator\":[\"1.000000\",\"1.000000\",\"1.000000\",\"1.000000\",\"50.000000\",\"1.000000\"],\"controlesSobrepostos\":0}"
+  },
+  {
+   "cenario": "ui-30-1920 6b fator digitado e Esc desfaz",
+   "ok": true,
+   "nota": "1.000000 -> 1.000000"
+  },
+  {
+   "cenario": "ui-30-1920 6c \"Lotes e custo\" abre o detalhe da linha (inline, aria-expanded)",
+   "ok": true,
+   "nota": "detalhe visivel=true"
+  },
+  {
+   "cenario": "ui-30-1920 7 revisao: todos os itens entram, custo da nota, 0 bloqueios",
+   "ok": true,
+   "nota": "custo esperado 1.642,00; Itens que entram no estoque 30 de 30"
+  },
+  {
+   "cenario": "ui-30-1920 8 confirmar pela tela: \"O estoque ja recebeu\"",
+   "ok": true,
+   "nota": "2829 ms"
+  },
+  {
+   "cenario": "ui-30-1920 9 integracao RECEBIDO",
+   "ok": true,
+   "nota": ""
+  },
+  {
+   "cenario": "ui-30-1920 10 Core: 1 recebimento, itens com quantidade (x fator) e custo total corretos",
+   "ok": true,
+   "nota": "recebimentos=1 itens=30 divergentes=0 valor_total=1642.00 nota=1642.00"
+  },
+  {
+   "cenario": "ui-30-1920 11 aparece na aba Concluidas com o estoque Recebido",
+   "ok": true,
+   "nota": "Estoque recebido\t"
+  },
+  {
+   "cenario": "ui-30-1920 12 reimportar o mesmo XML: tela avisa repetida, 1 documento",
+   "ok": true,
+   "nota": "documentos=1 Repetida"
+  },
+  {
+   "cenario": "ui-30-1920 13 confirmar de novo: nao duplica o recebimento",
+   "ok": true,
+   "nota": "status=200 recebimentos=1"
+  }
+ ],
+ "achados": []
+}
